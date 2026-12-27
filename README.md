@@ -2,6 +2,8 @@
 
 A React and TypeScript portfolio storefront based on the original design prototype. The catalogue, photography and founder story are sample content. Search, Saved, the bag and newsletter feedback are browser-only demonstrations. The bag and Saved reset on refresh.
 
+See the [checkout and order fulfilment plan](docs/checkout.md) for the proposed WhatsApp-based V1.
+
 ## Develop locally
 
 Use Node.js 24 or later.

@@ -1,0 +1,2306 @@
+[
+  {
+    "handle": "yan-namei-ji-the-scrub-rich-bubble-body-scrub",
+    "sku": "MGY-000-01",
+    "name": "Yan Namei Ji The Scrub Rich Bubble Body Scrub",
+    "category": "Body Care",
+    "type": "Body scrubs",
+    "price": 800,
+    "option": "Blend",
+    "label": "Milk & Peach / 350g",
+    "description": "Yan Namei Ji The Scrub Rich Bubble Body Scrub (Milk & Peach, 350g). Massage gently over damp skin and rinse.",
+    "image": "/assets/products/white/00-yan-namei-ji-the-scrub-rich-bubble-body-scrub-milk-peach-350g.webp",
+    "gallery": [
+      "/assets/products/white/00-yan-namei-ji-the-scrub-rich-bubble-body-scrub-milk-peach-350g.webp"
+    ],
+    "alt": "Yan Namei Ji The Scrub Rich Bubble Body Scrub (Milk & Peach, 350g)"
+  },
+  {
+    "handle": "coffee-sea-salt-bath-spa-scrub",
+    "sku": "MGY-019-01",
+    "name": "Coffee Sea Salt Bath Spa Scrub",
+    "category": "Body Care",
+    "type": "Body scrubs",
+    "price": 800,
+    "option": "",
+    "label": "Single",
+    "description": "Coffee Sea Salt Bath Spa Scrub. Massage gently over damp skin and rinse.",
+    "image": "/assets/products/white/19-coffee-sea-salt-bath-whitening-spa-scrub.webp",
+    "gallery": [
+      "/assets/products/white/19-coffee-sea-salt-bath-whitening-spa-scrub.webp"
+    ],
+    "alt": "Coffee Sea Salt Bath Spa Scrub"
+  },
+  {
+    "handle": "kojic-acid-sugar-scrub",
+    "sku": "MGY-062-01",
+    "name": "Kojic Acid Sugar Scrub",
+    "category": "Body Care",
+    "type": "Body scrubs",
+    "price": 800,
+    "option": "Net weight",
+    "label": "350g",
+    "description": "Kojic Acid Sugar Scrub (350g). Massage gently over damp skin and rinse.",
+    "image": "/assets/products/white/62-kojic-acid-sugar-scrub-350g.webp",
+    "gallery": [
+      "/assets/products/white/62-kojic-acid-sugar-scrub-350g.webp"
+    ],
+    "alt": "Kojic Acid Sugar Scrub (350g)"
+  },
+  {
+    "handle": "veet-gold-super-whitening-body-lotion",
+    "sku": "MGY-009-01",
+    "name": "Veet Gold Super Whitening Body Lotion",
+    "category": "Body Care",
+    "type": "Body lotions",
+    "price": 950,
+    "option": "Formula",
+    "label": "Papaya / 300ml",
+    "description": "Veet Gold Super Whitening Body Lotion (Papaya, 300ml). Smooth over clean body skin after bathing.",
+    "image": "/assets/products/white/09-papaya-super-whitening-lotion-300ml.webp",
+    "gallery": [
+      "/assets/products/white/09-papaya-super-whitening-lotion-300ml.webp"
+    ],
+    "alt": "Veet Gold Super Whitening Body Lotion (Papaya, 300ml)"
+  },
+  {
+    "handle": "veet-gold-super-whitening-body-lotion",
+    "sku": "MGY-009-02",
+    "name": "Veet Gold Super Whitening Body Lotion",
+    "category": "Body Care",
+    "type": "Body lotions",
+    "price": 950,
+    "option": "Formula",
+    "label": "Cocoa Butter / 300ml",
+    "description": "Veet Gold Super Whitening Body Lotion (Cocoa Butter, 300ml). Smooth over clean body skin after bathing.",
+    "image": "/assets/products/white/14-cocoa-butter-super-whitening-lotion-300ml.webp",
+    "gallery": [
+      "/assets/products/white/14-cocoa-butter-super-whitening-lotion-300ml.webp"
+    ],
+    "alt": "Veet Gold Super Whitening Body Lotion (Cocoa Butter, 300ml)"
+  },
+  {
+    "handle": "veet-gold-super-whitening-body-lotion",
+    "sku": "MGY-009-03",
+    "name": "Veet Gold Super Whitening Body Lotion",
+    "category": "Body Care",
+    "type": "Body lotions",
+    "price": 950,
+    "option": "Formula",
+    "label": "Almond / 300ml",
+    "description": "Veet Gold Super Whitening Body Lotion (Almond, 300ml). Smooth over clean body skin after bathing.",
+    "image": "/assets/products/white/27-almond-super-whitening-lotion-300ml.webp",
+    "gallery": [
+      "/assets/products/white/27-almond-super-whitening-lotion-300ml.webp"
+    ],
+    "alt": "Veet Gold Super Whitening Body Lotion (Almond, 300ml)"
+  },
+  {
+    "handle": "veet-gold-turmeric-super-whitening-oil",
+    "sku": "MGY-057-01",
+    "name": "Veet Gold Turmeric Super Whitening Oil",
+    "category": "Body Care",
+    "type": "Body oils",
+    "price": 500,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Veet Gold Turmeric Super Whitening Oil (100ml). Spread a small amount over damp body skin.",
+    "image": "/assets/products/white/57-turmeric-super-whitening-oil-100ml.webp",
+    "gallery": [
+      "/assets/products/white/57-turmeric-super-whitening-oil-100ml.webp"
+    ],
+    "alt": "Veet Gold Turmeric Super Whitening Oil (100ml)"
+  },
+  {
+    "handle": "veet-gold-turmeric-super-whitening-oil",
+    "sku": "MGY-057-02",
+    "name": "Veet Gold Turmeric Super Whitening Oil",
+    "category": "Body Care",
+    "type": "Body oils",
+    "price": 800,
+    "option": "Volume",
+    "label": "200ml",
+    "description": "Veet Gold Turmeric Super Whitening Oil (200ml). Spread a small amount over damp body skin.",
+    "image": "/assets/products/white/40-turmeric-super-whitening-oil-200ml.webp",
+    "gallery": [
+      "/assets/products/white/40-turmeric-super-whitening-oil-200ml.webp"
+    ],
+    "alt": "Veet Gold Turmeric Super Whitening Oil (200ml)"
+  },
+  {
+    "handle": "veet-gold-turmeric-super-whitening-oil",
+    "sku": "MGY-057-03",
+    "name": "Veet Gold Turmeric Super Whitening Oil",
+    "category": "Body Care",
+    "type": "Body oils",
+    "price": 1050,
+    "option": "Volume",
+    "label": "300ml",
+    "description": "Veet Gold Turmeric Super Whitening Oil (300ml). Spread a small amount over damp body skin.",
+    "image": "/assets/products/white/43-turmeric-super-whitening-oil-300ml.webp",
+    "gallery": [
+      "/assets/products/white/43-turmeric-super-whitening-oil-300ml.webp"
+    ],
+    "alt": "Veet Gold Turmeric Super Whitening Oil (300ml)"
+  },
+  {
+    "handle": "k-brothers-rice-milk-soap",
+    "sku": "MGY-051-01",
+    "name": "K Brothers Rice Milk Soap",
+    "category": "Body Care",
+    "type": "Bar soaps",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "K Brothers Rice Milk Soap. Work into a lather with water and rinse thoroughly.",
+    "image": "/assets/products/white/51-rice-milk-soap.webp",
+    "gallery": [
+      "/assets/products/white/51-rice-milk-soap.webp",
+      "/assets/products/white/15-rice-milk-soap-package.webp"
+    ],
+    "alt": "K Brothers Rice Milk Soap"
+  },
+  {
+    "handle": "kojie-san-skin-lightening-soap",
+    "sku": "MGY-018-01",
+    "name": "Kojie San Skin Lightening Soap",
+    "category": "Body Care",
+    "type": "Bar soaps",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Kojie San Skin Lightening Soap. Work into a lather with water and rinse thoroughly.",
+    "image": "/assets/products/white/18-skin-lightening-soap-kojie-san.webp",
+    "gallery": [
+      "/assets/products/white/18-skin-lightening-soap-kojie-san.webp"
+    ],
+    "alt": "Kojie San Skin Lightening Soap"
+  },
+  {
+    "handle": "veet-gold-turmeric-super-whitening-soap",
+    "sku": "MGY-023-01",
+    "name": "Veet Gold Turmeric Super Whitening Soap",
+    "category": "Body Care",
+    "type": "Bar soaps",
+    "price": 350,
+    "option": "Net weight",
+    "label": "250g",
+    "description": "Veet Gold Turmeric Super Whitening Soap (250g). Work into a lather with water and rinse thoroughly.",
+    "image": "/assets/products/white/23-turmeric-super-whitening-soap-250g.webp",
+    "gallery": [
+      "/assets/products/white/23-turmeric-super-whitening-soap-250g.webp"
+    ],
+    "alt": "Veet Gold Turmeric Super Whitening Soap (250g)"
+  },
+  {
+    "handle": "asantee-herbal-soap-with-honey",
+    "sku": "MGY-028-01",
+    "name": "Asantee Herbal Soap with Honey",
+    "category": "Body Care",
+    "type": "Bar soaps",
+    "price": 350,
+    "option": "Blend",
+    "label": "Papaya",
+    "description": "Asantee Herbal Soap with Honey (Papaya). Work into a lather with water and rinse thoroughly.",
+    "image": "/assets/products/white/28-asantee-papaya-honey-herbal-soap.webp",
+    "gallery": [
+      "/assets/products/white/28-asantee-papaya-honey-herbal-soap.webp"
+    ],
+    "alt": "Asantee Herbal Soap with Honey (Papaya)"
+  },
+  {
+    "handle": "asantee-herbal-soap-with-honey",
+    "sku": "MGY-028-02",
+    "name": "Asantee Herbal Soap with Honey",
+    "category": "Body Care",
+    "type": "Bar soaps",
+    "price": 350,
+    "option": "Blend",
+    "label": "Tamarind & Turmeric",
+    "description": "Asantee Herbal Soap with Honey (Tamarind & Turmeric). Work into a lather with water and rinse thoroughly.",
+    "image": "/assets/products/white/63-asantee-tamarind-turmeric-w-honey-soap.webp",
+    "gallery": [
+      "/assets/products/white/63-asantee-tamarind-turmeric-w-honey-soap.webp"
+    ],
+    "alt": "Asantee Herbal Soap with Honey (Tamarind & Turmeric)"
+  },
+  {
+    "handle": "dr-rashel-black-soap",
+    "sku": "MGY-049-01",
+    "name": "Dr Rashel Black Soap",
+    "category": "Body Care",
+    "type": "Bar soaps",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Dr Rashel Black Soap. Work into a lather with water and rinse thoroughly.",
+    "image": "/assets/products/white/49-black-soap-dr-rashel.webp",
+    "gallery": [
+      "/assets/products/white/49-black-soap-dr-rashel.webp"
+    ],
+    "alt": "Dr Rashel Black Soap"
+  },
+  {
+    "handle": "eskoda-pink-roll-on-deodorant",
+    "sku": "MGY-007-01",
+    "name": "Eskoda Pink Roll-On Deodorant",
+    "category": "Body Care",
+    "type": "Roll-on deodorants",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Eskoda Pink Roll-On Deodorant. Roll onto clean, dry underarms and allow to dry.",
+    "image": "/assets/products/white/07-eskoda-pink-deodorant-rollon.webp",
+    "gallery": [
+      "/assets/products/white/07-eskoda-pink-deodorant-rollon.webp"
+    ],
+    "alt": "Eskoda Pink Roll-On Deodorant"
+  },
+  {
+    "handle": "darker-norie-roll-on-deodorant",
+    "sku": "MGY-050-01",
+    "name": "Darker Norie Roll-On Deodorant",
+    "category": "Body Care",
+    "type": "Roll-on deodorants",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Darker Norie Roll-On Deodorant. Roll onto clean, dry underarms and allow to dry.",
+    "image": "/assets/products/white/50-darker-norie-deodorant-rollon.webp",
+    "gallery": [
+      "/assets/products/white/50-darker-norie-deodorant-rollon.webp"
+    ],
+    "alt": "Darker Norie Roll-On Deodorant"
+  },
+  {
+    "handle": "kiss-beauty-vitamin-e-serum",
+    "sku": "MGY-034-01",
+    "name": "Kiss Beauty Vitamin E Serum",
+    "category": "Skincare",
+    "type": "Face serums",
+    "price": 650,
+    "option": "Volume",
+    "label": "30ml",
+    "description": "Kiss Beauty Vitamin E Serum (30ml). Smooth a few drops onto clean skin before moisturiser.",
+    "image": "/assets/products/white/34-vitamin-e-serum-kiss-beauty.webp",
+    "gallery": [
+      "/assets/products/white/34-vitamin-e-serum-kiss-beauty.webp",
+      "/assets/products/white/01-vitamin-e-serum-side-kiss-beauty.webp",
+      "/assets/products/white/58-vitamin-e-serum-back-kiss-beauty.webp"
+    ],
+    "alt": "Kiss Beauty Vitamin E Serum (30ml)"
+  },
+  {
+    "handle": "fruit-of-the-wokali-collagen-anti-aging-serum",
+    "sku": "MGY-004-01",
+    "name": "Fruit of the Wokali Collagen Anti-Aging Serum",
+    "category": "Skincare",
+    "type": "Face serums",
+    "price": 650,
+    "option": "",
+    "label": "Single",
+    "description": "Fruit of the Wokali Collagen Anti-Aging Serum. Smooth a few drops onto clean skin before moisturiser.",
+    "image": "/assets/products/white/04-collagen-anti-aging-serum.webp",
+    "gallery": [
+      "/assets/products/white/04-collagen-anti-aging-serum.webp"
+    ],
+    "alt": "Fruit of the Wokali Collagen Anti-Aging Serum"
+  },
+  {
+    "handle": "fruit-of-the-wokali-snail-facial-serum",
+    "sku": "MGY-006-01",
+    "name": "Fruit of the Wokali Snail Facial Serum",
+    "category": "Skincare",
+    "type": "Face serums",
+    "price": 650,
+    "option": "",
+    "label": "Single",
+    "description": "Fruit of the Wokali Snail Facial Serum. Smooth a few drops onto clean skin before moisturiser.",
+    "image": "/assets/products/white/06-snail-facial-serum.webp",
+    "gallery": [
+      "/assets/products/white/06-snail-facial-serum.webp"
+    ],
+    "alt": "Fruit of the Wokali Snail Facial Serum"
+  },
+  {
+    "handle": "fruit-of-the-wokali-99-vitamin-c-facial-serum",
+    "sku": "MGY-021-01",
+    "name": "Fruit of the Wokali 99% Vitamin C Facial Serum",
+    "category": "Skincare",
+    "type": "Face serums",
+    "price": 650,
+    "option": "",
+    "label": "Single",
+    "description": "Fruit of the Wokali 99% Vitamin C Facial Serum. Smooth a few drops onto clean skin before moisturiser.",
+    "image": "/assets/products/white/21-99-vitamin-c-facial-serum.webp",
+    "gallery": [
+      "/assets/products/white/21-99-vitamin-c-facial-serum.webp"
+    ],
+    "alt": "Fruit of the Wokali 99% Vitamin C Facial Serum"
+  },
+  {
+    "handle": "sadoer-turmeric-anti-oxidation-face-serum",
+    "sku": "MGY-039-01",
+    "name": "Sadoer Turmeric Anti-Oxidation Face Serum",
+    "category": "Skincare",
+    "type": "Face serums",
+    "price": 650,
+    "option": "Volume",
+    "label": "30ml",
+    "description": "Sadoer Turmeric Anti-Oxidation Face Serum (30ml). Smooth a few drops onto clean skin before moisturiser.",
+    "image": "/assets/products/white/39-turmeric-antioxidation-face-serum-30ml-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/39-turmeric-antioxidation-face-serum-30ml-sadoer.webp"
+    ],
+    "alt": "Sadoer Turmeric Anti-Oxidation Face Serum (30ml)"
+  },
+  {
+    "handle": "sadoer-turmeric-antioxygen-acne-cleanser",
+    "sku": "MGY-003-01",
+    "name": "Sadoer Turmeric Antioxygen Acne Cleanser",
+    "category": "Skincare",
+    "type": "Facial cleansers",
+    "price": 550,
+    "option": "Net weight",
+    "label": "100g",
+    "description": "Sadoer Turmeric Antioxygen Acne Cleanser (100g). Massage onto damp skin and rinse with water.",
+    "image": "/assets/products/white/03-turmeric-antioxygen-acne-cleanser-100g-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/03-turmeric-antioxygen-acne-cleanser-100g-sadoer.webp"
+    ],
+    "alt": "Sadoer Turmeric Antioxygen Acne Cleanser (100g)"
+  },
+  {
+    "handle": "sadoer-turmeric-kojic-acid-cleansing-mousse",
+    "sku": "MGY-016-01",
+    "name": "Sadoer Turmeric & Kojic Acid Cleansing Mousse",
+    "category": "Skincare",
+    "type": "Facial cleansers",
+    "price": 550,
+    "option": "Volume",
+    "label": "120ml",
+    "description": "Sadoer Turmeric & Kojic Acid Cleansing Mousse (120ml). Massage onto damp skin and rinse with water.",
+    "image": "/assets/products/white/16-turmeric-cleaning-mousse-kojic-acid-120ml-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/16-turmeric-cleaning-mousse-kojic-acid-120ml-sadoer.webp"
+    ],
+    "alt": "Sadoer Turmeric & Kojic Acid Cleansing Mousse (120ml)"
+  },
+  {
+    "handle": "sadoer-aloe-vera-hydro-moist-face-mousse",
+    "sku": "MGY-047-01",
+    "name": "Sadoer Aloe Vera Hydro Moist Face Mousse",
+    "category": "Skincare",
+    "type": "Facial cleansers",
+    "price": 550,
+    "option": "",
+    "label": "Single",
+    "description": "Sadoer Aloe Vera Hydro Moist Face Mousse. Massage onto damp skin and rinse with water.",
+    "image": "/assets/products/white/47-aloe-vera-face-mousse-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/47-aloe-vera-face-mousse-sadoer.webp"
+    ],
+    "alt": "Sadoer Aloe Vera Hydro Moist Face Mousse"
+  },
+  {
+    "handle": "sadoer-kojic-acid-turmeric-cleansing-pads",
+    "sku": "MGY-022-01",
+    "name": "Sadoer Kojic Acid Turmeric Cleansing Pads",
+    "category": "Skincare",
+    "type": "Cleansing pads",
+    "price": 700,
+    "option": "Pack Size",
+    "label": "50 pads",
+    "description": "Sadoer Kojic Acid Turmeric Cleansing Pads (50 pads). Sweep a pad gently over the face, avoiding the eye area.",
+    "image": "/assets/products/white/22-kojic-acid-turmeric-cleaning-pads-50-pads-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/22-kojic-acid-turmeric-cleaning-pads-50-pads-sadoer.webp"
+    ],
+    "alt": "Sadoer Kojic Acid Turmeric Cleansing Pads (50 pads)"
+  },
+  {
+    "handle": "99-aloe-vera-soothing-gel",
+    "sku": "MGY-024-01",
+    "name": "99% Aloe Vera Soothing Gel",
+    "category": "Skincare",
+    "type": "Moisturisers",
+    "price": 350,
+    "option": "Volume",
+    "label": "120ml",
+    "description": "99% Aloe Vera Soothing Gel (120ml). Smooth a thin layer over clean skin.",
+    "image": "/assets/products/white/24-aloe-vera-soothing-gel-120ml.webp",
+    "gallery": [
+      "/assets/products/white/24-aloe-vera-soothing-gel-120ml.webp"
+    ],
+    "alt": "99% Aloe Vera Soothing Gel (120ml)"
+  },
+  {
+    "handle": "99-aloe-vera-soothing-gel",
+    "sku": "MGY-024-02",
+    "name": "99% Aloe Vera Soothing Gel",
+    "category": "Skincare",
+    "type": "Moisturisers",
+    "price": 450,
+    "option": "Volume",
+    "label": "160ml",
+    "description": "99% Aloe Vera Soothing Gel (160ml). Smooth a thin layer over clean skin.",
+    "image": "/assets/products/white/25-aloe-vera-soothing-gel-160ml.webp",
+    "gallery": [
+      "/assets/products/white/25-aloe-vera-soothing-gel-160ml.webp"
+    ],
+    "alt": "99% Aloe Vera Soothing Gel (160ml)"
+  },
+  {
+    "handle": "99-aloe-vera-soothing-gel",
+    "sku": "MGY-024-03",
+    "name": "99% Aloe Vera Soothing Gel",
+    "category": "Skincare",
+    "type": "Moisturisers",
+    "price": 650,
+    "option": "Volume",
+    "label": "260ml",
+    "description": "99% Aloe Vera Soothing Gel (260ml). Smooth a thin layer over clean skin.",
+    "image": "/assets/products/white/05-aloe-vera-soothing-gel-260ml.webp",
+    "gallery": [
+      "/assets/products/white/05-aloe-vera-soothing-gel-260ml.webp"
+    ],
+    "alt": "99% Aloe Vera Soothing Gel (260ml)"
+  },
+  {
+    "handle": "sadoer-turmeric-antioxidant-repair-face-cream",
+    "sku": "MGY-017-01",
+    "name": "Sadoer Turmeric Antioxidant Repair Face Cream",
+    "category": "Skincare",
+    "type": "Moisturisers",
+    "price": 650,
+    "option": "Net weight",
+    "label": "50g",
+    "description": "Sadoer Turmeric Antioxidant Repair Face Cream (50g). Smooth a thin layer over clean skin.",
+    "image": "/assets/products/white/17-turmeric-antioxidant-repair-face-cream-50g-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/17-turmeric-antioxidant-repair-face-cream-50g-sadoer.webp"
+    ],
+    "alt": "Sadoer Turmeric Antioxidant Repair Face Cream (50g)"
+  },
+  {
+    "handle": "sadoer-collagen-anti-aging-facial-mask",
+    "sku": "MGY-013-01",
+    "name": "Sadoer Collagen Anti-Aging Facial Mask",
+    "category": "Skincare",
+    "type": "Face masks",
+    "price": 150,
+    "option": "Pack Size",
+    "label": "1 mask",
+    "description": "Sadoer Collagen Anti-Aging Facial Mask (1 mask). Place the sheet over clean skin and remove after the time stated on the pouch.",
+    "image": "/assets/products/white/13-collagen-anti-aging-facial-mask.webp",
+    "gallery": [
+      "/assets/products/white/13-collagen-anti-aging-facial-mask.webp"
+    ],
+    "alt": "Sadoer Collagen Anti-Aging Facial Mask (1 mask)"
+  },
+  {
+    "handle": "sadoer-collagen-firming-skincare-set",
+    "sku": "MGY-008-01",
+    "name": "Sadoer Collagen Firming Skincare Set",
+    "category": "Skincare",
+    "type": "Skincare sets",
+    "price": 2850,
+    "option": "Pack Size",
+    "label": "6 pieces",
+    "description": "Sadoer Collagen Firming Skincare Set (6 pieces). Follow the directions on each product in the set.",
+    "image": "/assets/products/white/08-collagen-firming-6-piece-set-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/08-collagen-firming-6-piece-set-sadoer.webp"
+    ],
+    "alt": "Sadoer Collagen Firming Skincare Set (6 pieces)"
+  },
+  {
+    "handle": "sadoer-collagen-anti-aging-sunscreen-lotion",
+    "sku": "MGY-031-01",
+    "name": "Sadoer Collagen Anti-Aging Sunscreen Lotion",
+    "category": "Skincare",
+    "type": "Sun care",
+    "price": 1100,
+    "option": "Volume",
+    "label": "400ml",
+    "description": "Sadoer Collagen Anti-Aging Sunscreen Lotion (400ml). Follow the bottle directions for application and reapplication.",
+    "image": "/assets/products/white/31-anti-aging-collagen-sunscreen-lotion-400ml-sadoer.webp",
+    "gallery": [
+      "/assets/products/white/31-anti-aging-collagen-sunscreen-lotion-400ml-sadoer.webp"
+    ],
+    "alt": "Sadoer Collagen Anti-Aging Sunscreen Lotion (400ml)"
+  },
+  {
+    "handle": "olis-probiotic-prebiotic-gummies",
+    "sku": "MGY-002-01",
+    "name": "OLIS Probiotic + Prebiotic Gummies",
+    "category": "Wellness",
+    "type": "Gummies",
+    "price": 1750,
+    "option": "Pack Size",
+    "label": "60 pieces",
+    "description": "OLIS Probiotic + Prebiotic Gummies (60 pieces). Check the serving instructions and warnings on the bottle before use.",
+    "image": "/assets/products/white/02-probiotic-prebiotic-gummies-60-pieces.webp",
+    "gallery": [
+      "/assets/products/white/02-probiotic-prebiotic-gummies-60-pieces.webp"
+    ],
+    "alt": "OLIS Probiotic + Prebiotic Gummies (60 pieces)"
+  },
+  {
+    "handle": "veet-gold-turmeric-curcumin-ginger-gummies",
+    "sku": "MGY-010-01",
+    "name": "Veet Gold Turmeric Curcumin & Ginger Gummies",
+    "category": "Wellness",
+    "type": "Gummies",
+    "price": 1750,
+    "option": "Pack Size",
+    "label": "60 pieces",
+    "description": "Veet Gold Turmeric Curcumin & Ginger Gummies (60 pieces). Check the serving instructions and warnings on the bottle before use.",
+    "image": "/assets/products/white/10-turmeric-curcumin-ginger-gummies-60-pieces.webp",
+    "gallery": [
+      "/assets/products/white/10-turmeric-curcumin-ginger-gummies-60-pieces.webp"
+    ],
+    "alt": "Veet Gold Turmeric Curcumin & Ginger Gummies (60 pieces)"
+  },
+  {
+    "handle": "envy-apple-cider-vinegar-gummies",
+    "sku": "MGY-012-01",
+    "name": "Envy Apple Cider Vinegar Gummies",
+    "category": "Wellness",
+    "type": "Gummies",
+    "price": 1750,
+    "option": "Pack Size",
+    "label": "60 pieces",
+    "description": "Envy Apple Cider Vinegar Gummies (60 pieces). Check the serving instructions and warnings on the bottle before use.",
+    "image": "/assets/products/white/12-apple-cider-vinegar-gummies-60-pieces.webp",
+    "gallery": [
+      "/assets/products/white/12-apple-cider-vinegar-gummies-60-pieces.webp"
+    ],
+    "alt": "Envy Apple Cider Vinegar Gummies (60 pieces)"
+  },
+  {
+    "handle": "beauty-care-omega-3-fish-oil",
+    "sku": "MGY-032-01",
+    "name": "Beauty Care Omega-3 Fish Oil",
+    "category": "Wellness",
+    "type": "Supplements",
+    "price": 1850,
+    "option": "Pack Size",
+    "label": "60 pieces",
+    "description": "Beauty Care Omega-3 Fish Oil (60 pieces). Refer to the package for ingredients, serving size and warnings.",
+    "image": "/assets/products/white/32-omega-3-fish-oil-60-pieces.webp",
+    "gallery": [
+      "/assets/products/white/32-omega-3-fish-oil-60-pieces.webp"
+    ],
+    "alt": "Beauty Care Omega-3 Fish Oil (60 pieces)"
+  },
+  {
+    "handle": "jiabei-health-women-s-probiotic-slippery-elm",
+    "sku": "MGY-044-01",
+    "name": "Jiabei Health Women's Probiotic + Slippery Elm",
+    "category": "Wellness",
+    "type": "Supplements",
+    "price": 1850,
+    "option": "",
+    "label": "Single",
+    "description": "Jiabei Health Women's Probiotic + Slippery Elm. Refer to the package for ingredients, serving size and warnings.",
+    "image": "/assets/products/white/44-womens-probiotic-slippery-elm.webp",
+    "gallery": [
+      "/assets/products/white/44-womens-probiotic-slippery-elm.webp"
+    ],
+    "alt": "Jiabei Health Women's Probiotic + Slippery Elm"
+  },
+  {
+    "handle": "diviloo-9pm-eau-de-parfum",
+    "sku": "MGY-035-01",
+    "name": "Diviloo 9PM Eau de Parfum",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 2500,
+    "option": "Scent",
+    "label": "Original / 100ml",
+    "description": "Diviloo 9PM Eau de Parfum (Original, 100ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/35-9pm-eau-de-parfum-100ml.webp",
+    "gallery": [
+      "/assets/products/white/35-9pm-eau-de-parfum-100ml.webp",
+      "/assets/products/white/38-9pm-2-eau-de-parfum-100ml.webp"
+    ],
+    "alt": "Diviloo 9PM Eau de Parfum (Original, 100ml)"
+  },
+  {
+    "handle": "diviloo-9pm-eau-de-parfum",
+    "sku": "MGY-035-02",
+    "name": "Diviloo 9PM Eau de Parfum",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 2500,
+    "option": "Scent",
+    "label": "Elixir / 100ml",
+    "description": "Diviloo 9PM Eau de Parfum (Elixir, 100ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/11-9pm-elixir-eau-de-parfum-100ml.webp",
+    "gallery": [
+      "/assets/products/white/11-9pm-elixir-eau-de-parfum-100ml.webp"
+    ],
+    "alt": "Diviloo 9PM Eau de Parfum (Elixir, 100ml)"
+  },
+  {
+    "handle": "diviloo-9pm-eau-de-parfum",
+    "sku": "MGY-035-03",
+    "name": "Diviloo 9PM Eau de Parfum",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 2500,
+    "option": "Scent",
+    "label": "Rebel / 100ml",
+    "description": "Diviloo 9PM Eau de Parfum (Rebel, 100ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/26-9pm-rebel-eau-de-parfum-100ml.webp",
+    "gallery": [
+      "/assets/products/white/26-9pm-rebel-eau-de-parfum-100ml.webp"
+    ],
+    "alt": "Diviloo 9PM Eau de Parfum (Rebel, 100ml)"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-01",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "9PM Elixir / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (9PM Elixir, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-02",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "Fakhar Lattafa / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (Fakhar Lattafa, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-03",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "Mayar / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (Mayar, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-04",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "Hayaati / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (Hayaati, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-05",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "Club de Nuit Woman / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (Club de Nuit Woman, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-06",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "Now Rouge / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (Now Rouge, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-030-07",
+    "name": "Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 700,
+    "option": "Scent",
+    "label": "Hayaati Florence / 35ml",
+    "description": "Mini Eau de Parfum Travel Spray (Hayaati Florence, 35ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp",
+    "gallery": [
+      "/assets/products/white/30-assorted-mini-eau-de-parfum-travel-spray-35ml-multiple.webp"
+    ],
+    "alt": "Mini Eau de Parfum Travel Spray display showing multiple scents"
+  },
+  {
+    "handle": "afnan-mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-076-01",
+    "name": "Afnan Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 500,
+    "option": "Scent",
+    "label": "Yara / 20ml",
+    "description": "Afnan Mini Eau de Parfum Travel Spray (Yara, 20ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp",
+    "gallery": [
+      "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp"
+    ],
+    "alt": "Afnan Mini Eau de Parfum Travel Spray"
+  },
+  {
+    "handle": "afnan-mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-076-02",
+    "name": "Afnan Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 500,
+    "option": "Scent",
+    "label": "Ameerat Al Arab / 20ml",
+    "description": "Afnan Mini Eau de Parfum Travel Spray (Ameerat Al Arab, 20ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp",
+    "gallery": [
+      "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp"
+    ],
+    "alt": "Afnan Mini Eau de Parfum Travel Spray"
+  },
+  {
+    "handle": "afnan-mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-076-03",
+    "name": "Afnan Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 500,
+    "option": "Scent",
+    "label": "Haya / 20ml",
+    "description": "Afnan Mini Eau de Parfum Travel Spray (Haya, 20ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp",
+    "gallery": [
+      "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp"
+    ],
+    "alt": "Afnan Mini Eau de Parfum Travel Spray"
+  },
+  {
+    "handle": "afnan-mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-076-04",
+    "name": "Afnan Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 500,
+    "option": "Scent",
+    "label": "Her Confession / 20ml",
+    "description": "Afnan Mini Eau de Parfum Travel Spray (Her Confession, 20ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp",
+    "gallery": [
+      "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp"
+    ],
+    "alt": "Afnan Mini Eau de Parfum Travel Spray"
+  },
+  {
+    "handle": "afnan-mini-eau-de-parfum-travel-spray",
+    "sku": "MGY-076-05",
+    "name": "Afnan Mini Eau de Parfum Travel Spray",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 500,
+    "option": "Scent",
+    "label": "Asad / 20ml",
+    "description": "Afnan Mini Eau de Parfum Travel Spray (Asad, 20ml). Spray lightly onto pulse points.",
+    "image": "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp",
+    "gallery": [
+      "/assets/products/white/46-afnan-mini-eau-de-parfum-travel-spray-20ml.webp"
+    ],
+    "alt": "Afnan Mini Eau de Parfum Travel Spray"
+  },
+  {
+    "handle": "dear-body-signature-collection-mini-body-splash",
+    "sku": "MGY-072-01",
+    "name": "Dear Body Signature Collection Mini Body Splash",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 450,
+    "option": "Scent",
+    "label": "Berry Vanilla / 59ml",
+    "description": "Dear Body Signature Collection Mini Body Splash (Berry Vanilla, 59ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp",
+    "gallery": [
+      "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp"
+    ],
+    "alt": "Dear Body Signature Collection Mini Body Splash"
+  },
+  {
+    "handle": "dear-body-signature-collection-mini-body-splash",
+    "sku": "MGY-072-02",
+    "name": "Dear Body Signature Collection Mini Body Splash",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 450,
+    "option": "Scent",
+    "label": "Warm Night / 59ml",
+    "description": "Dear Body Signature Collection Mini Body Splash (Warm Night, 59ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp",
+    "gallery": [
+      "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp"
+    ],
+    "alt": "Dear Body Signature Collection Mini Body Splash"
+  },
+  {
+    "handle": "dear-body-signature-collection-mini-body-splash",
+    "sku": "MGY-072-03",
+    "name": "Dear Body Signature Collection Mini Body Splash",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 450,
+    "option": "Scent",
+    "label": "Enjoy Life / 59ml",
+    "description": "Dear Body Signature Collection Mini Body Splash (Enjoy Life, 59ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp",
+    "gallery": [
+      "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp"
+    ],
+    "alt": "Dear Body Signature Collection Mini Body Splash"
+  },
+  {
+    "handle": "dear-body-signature-collection-mini-body-splash",
+    "sku": "MGY-072-04",
+    "name": "Dear Body Signature Collection Mini Body Splash",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 450,
+    "option": "Scent",
+    "label": "Japanese Cherry Blossom / 59ml",
+    "description": "Dear Body Signature Collection Mini Body Splash (Japanese Cherry Blossom, 59ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp",
+    "gallery": [
+      "/assets/products/white/45-dear-body-signature-collection-mini-body-splash-59ml.webp"
+    ],
+    "alt": "Dear Body Signature Collection Mini Body Splash"
+  },
+  {
+    "handle": "dear-body-body-mist",
+    "sku": "MGY-055-01",
+    "name": "Dear Body Body Mist",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 900,
+    "option": "Scent",
+    "label": "Tuesday / 250ml",
+    "description": "Dear Body Body Mist (Tuesday, 250ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/55-tuesday-body-mist-dear-body.webp",
+    "gallery": [
+      "/assets/products/white/55-tuesday-body-mist-dear-body.webp"
+    ],
+    "alt": "Dear Body Body Mist (Tuesday, 250ml)"
+  },
+  {
+    "handle": "dear-body-body-mist",
+    "sku": "MGY-055-02",
+    "name": "Dear Body Body Mist",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 900,
+    "option": "Scent",
+    "label": "Saturday / 250ml",
+    "description": "Dear Body Body Mist (Saturday, 250ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/84-saturday-body-mist-dear-body.webp",
+    "gallery": [
+      "/assets/products/white/84-saturday-body-mist-dear-body.webp"
+    ],
+    "alt": "Dear Body Body Mist (Saturday, 250ml)"
+  },
+  {
+    "handle": "body-philosophy-fragrance-mist",
+    "sku": "MGY-048-01",
+    "name": "Body Philosophy Fragrance Mist",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 900,
+    "option": "Scent",
+    "label": "Sexy Night / 250ml",
+    "description": "Body Philosophy Fragrance Mist (Sexy Night, 250ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/48-sexy-night-fragrance-mist.webp",
+    "gallery": [
+      "/assets/products/white/48-sexy-night-fragrance-mist.webp"
+    ],
+    "alt": "Body Philosophy Fragrance Mist (Sexy Night, 250ml)"
+  },
+  {
+    "handle": "body-philosophy-fragrance-mist",
+    "sku": "MGY-048-02",
+    "name": "Body Philosophy Fragrance Mist",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 900,
+    "option": "Scent",
+    "label": "Cocktail & Confetti / 250ml",
+    "description": "Body Philosophy Fragrance Mist (Cocktail & Confetti, 250ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/83-philosophy-cocktail-confetti-fragrance-mist.webp",
+    "gallery": [
+      "/assets/products/white/83-philosophy-cocktail-confetti-fragrance-mist.webp"
+    ],
+    "alt": "Body Philosophy Fragrance Mist (Cocktail & Confetti, 250ml)"
+  },
+  {
+    "handle": "burphrise-pink-fragrance-mist",
+    "sku": "MGY-065-01",
+    "name": "Burphrise Pink Fragrance Mist",
+    "category": "Fragrance",
+    "type": "Body mists",
+    "price": 900,
+    "option": "Volume",
+    "label": "250ml",
+    "description": "Burphrise Pink Fragrance Mist (250ml). Mist lightly over the body, avoiding the face.",
+    "image": "/assets/products/white/65-burphrise-pink-fragrance-mist.webp",
+    "gallery": [
+      "/assets/products/white/65-burphrise-pink-fragrance-mist.webp"
+    ],
+    "alt": "Burphrise Pink Fragrance Mist (250ml)"
+  },
+  {
+    "handle": "classic-dream-fix-me-matte-poreless-liquid-foundation",
+    "sku": "MGY-033-01",
+    "name": "Classic Dream Fix Me! Matte + Poreless Liquid Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "235 / 37ml",
+    "description": "Classic Dream Fix Me! Matte + Poreless Liquid Foundation (235, 37ml). Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/33-classic-dream-fix-me-matte-poreless-liquid-foundation.webp",
+    "gallery": [
+      "/assets/products/white/33-classic-dream-fix-me-matte-poreless-liquid-foundation.webp"
+    ],
+    "alt": "Classic Dream Fix Me! Matte + Poreless Liquid Foundation (235, 37ml)"
+  },
+  {
+    "handle": "black-opal-lightful-perfect-finish-uv-2-in-1-foundation",
+    "sku": "MGY-081-01",
+    "name": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "Tray position 1",
+    "description": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation. Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/70-2-in-1-foundation-black-opal.webp",
+    "gallery": [
+      "/assets/products/white/70-2-in-1-foundation-black-opal.webp"
+    ],
+    "alt": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation"
+  },
+  {
+    "handle": "black-opal-lightful-perfect-finish-uv-2-in-1-foundation",
+    "sku": "MGY-081-02",
+    "name": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "Tray position 2",
+    "description": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation. Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/70-2-in-1-foundation-black-opal.webp",
+    "gallery": [
+      "/assets/products/white/70-2-in-1-foundation-black-opal.webp"
+    ],
+    "alt": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation"
+  },
+  {
+    "handle": "black-opal-lightful-perfect-finish-uv-2-in-1-foundation",
+    "sku": "MGY-081-03",
+    "name": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "Tray position 3",
+    "description": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation. Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/70-2-in-1-foundation-black-opal.webp",
+    "gallery": [
+      "/assets/products/white/70-2-in-1-foundation-black-opal.webp"
+    ],
+    "alt": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation"
+  },
+  {
+    "handle": "black-opal-lightful-perfect-finish-uv-2-in-1-foundation",
+    "sku": "MGY-081-04",
+    "name": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "Tray position 4",
+    "description": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation. Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/70-2-in-1-foundation-black-opal.webp",
+    "gallery": [
+      "/assets/products/white/70-2-in-1-foundation-black-opal.webp"
+    ],
+    "alt": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation"
+  },
+  {
+    "handle": "black-opal-lightful-perfect-finish-uv-2-in-1-foundation",
+    "sku": "MGY-081-05",
+    "name": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "Tray position 5",
+    "description": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation. Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/70-2-in-1-foundation-black-opal.webp",
+    "gallery": [
+      "/assets/products/white/70-2-in-1-foundation-black-opal.webp"
+    ],
+    "alt": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation"
+  },
+  {
+    "handle": "black-opal-lightful-perfect-finish-uv-2-in-1-foundation",
+    "sku": "MGY-081-06",
+    "name": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation",
+    "category": "Makeup",
+    "type": "Foundation",
+    "price": 850,
+    "option": "Shade",
+    "label": "Tray position 6",
+    "description": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation. Blend a thin layer from the centre of the face outwards.",
+    "image": "/assets/products/white/70-2-in-1-foundation-black-opal.webp",
+    "gallery": [
+      "/assets/products/white/70-2-in-1-foundation-black-opal.webp"
+    ],
+    "alt": "Black Opal Lightful Perfect Finish UV 2-in-1 Foundation"
+  },
+  {
+    "handle": "kiss-beauty-chocolate-bar-lip-gloss",
+    "sku": "MGY-036-01",
+    "name": "Kiss Beauty Chocolate Bar Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "",
+    "label": "Single",
+    "description": "Kiss Beauty Chocolate Bar Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/36-chocolate-bar-lip-gloss-kiss-beauty.webp",
+    "gallery": [
+      "/assets/products/white/36-chocolate-bar-lip-gloss-kiss-beauty.webp"
+    ],
+    "alt": "Kiss Beauty Chocolate Bar Lip Gloss"
+  },
+  {
+    "handle": "3q-beauty-glitter-shiny-lip-gloss",
+    "sku": "MGY-082-01",
+    "name": "3Q Beauty Glitter Shiny Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 1",
+    "description": "3Q Beauty Glitter Shiny Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/37-glitter-shiny-lip-gloss.webp",
+    "gallery": [
+      "/assets/products/white/37-glitter-shiny-lip-gloss.webp"
+    ],
+    "alt": "3Q Beauty Glitter Shiny Lip Gloss"
+  },
+  {
+    "handle": "3q-beauty-glitter-shiny-lip-gloss",
+    "sku": "MGY-082-02",
+    "name": "3Q Beauty Glitter Shiny Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 2",
+    "description": "3Q Beauty Glitter Shiny Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/37-glitter-shiny-lip-gloss.webp",
+    "gallery": [
+      "/assets/products/white/37-glitter-shiny-lip-gloss.webp"
+    ],
+    "alt": "3Q Beauty Glitter Shiny Lip Gloss"
+  },
+  {
+    "handle": "3q-beauty-glitter-shiny-lip-gloss",
+    "sku": "MGY-082-03",
+    "name": "3Q Beauty Glitter Shiny Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 3",
+    "description": "3Q Beauty Glitter Shiny Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/37-glitter-shiny-lip-gloss.webp",
+    "gallery": [
+      "/assets/products/white/37-glitter-shiny-lip-gloss.webp"
+    ],
+    "alt": "3Q Beauty Glitter Shiny Lip Gloss"
+  },
+  {
+    "handle": "3q-beauty-glitter-shiny-lip-gloss",
+    "sku": "MGY-082-04",
+    "name": "3Q Beauty Glitter Shiny Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 4",
+    "description": "3Q Beauty Glitter Shiny Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/37-glitter-shiny-lip-gloss.webp",
+    "gallery": [
+      "/assets/products/white/37-glitter-shiny-lip-gloss.webp"
+    ],
+    "alt": "3Q Beauty Glitter Shiny Lip Gloss"
+  },
+  {
+    "handle": "3q-beauty-glitter-shiny-lip-gloss",
+    "sku": "MGY-082-05",
+    "name": "3Q Beauty Glitter Shiny Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 5",
+    "description": "3Q Beauty Glitter Shiny Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/37-glitter-shiny-lip-gloss.webp",
+    "gallery": [
+      "/assets/products/white/37-glitter-shiny-lip-gloss.webp"
+    ],
+    "alt": "3Q Beauty Glitter Shiny Lip Gloss"
+  },
+  {
+    "handle": "3q-beauty-glitter-shiny-lip-gloss",
+    "sku": "MGY-082-06",
+    "name": "3Q Beauty Glitter Shiny Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 6",
+    "description": "3Q Beauty Glitter Shiny Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/37-glitter-shiny-lip-gloss.webp",
+    "gallery": [
+      "/assets/products/white/37-glitter-shiny-lip-gloss.webp"
+    ],
+    "alt": "3Q Beauty Glitter Shiny Lip Gloss"
+  },
+  {
+    "handle": "romantic-bird-matte-lip-gloss",
+    "sku": "MGY-059-01",
+    "name": "Romantic Bird Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 1",
+    "description": "Romantic Bird Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/42-matte-lipgloss.webp",
+    "gallery": [
+      "/assets/products/white/42-matte-lipgloss.webp"
+    ],
+    "alt": "Romantic Bird Matte Lip Gloss"
+  },
+  {
+    "handle": "romantic-bird-matte-lip-gloss",
+    "sku": "MGY-059-02",
+    "name": "Romantic Bird Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 2",
+    "description": "Romantic Bird Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/42-matte-lipgloss.webp",
+    "gallery": [
+      "/assets/products/white/42-matte-lipgloss.webp"
+    ],
+    "alt": "Romantic Bird Matte Lip Gloss"
+  },
+  {
+    "handle": "romantic-bird-matte-lip-gloss",
+    "sku": "MGY-059-03",
+    "name": "Romantic Bird Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 3",
+    "description": "Romantic Bird Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/42-matte-lipgloss.webp",
+    "gallery": [
+      "/assets/products/white/42-matte-lipgloss.webp"
+    ],
+    "alt": "Romantic Bird Matte Lip Gloss"
+  },
+  {
+    "handle": "romantic-bird-matte-lip-gloss",
+    "sku": "MGY-059-04",
+    "name": "Romantic Bird Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 4",
+    "description": "Romantic Bird Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/42-matte-lipgloss.webp",
+    "gallery": [
+      "/assets/products/white/42-matte-lipgloss.webp"
+    ],
+    "alt": "Romantic Bird Matte Lip Gloss"
+  },
+  {
+    "handle": "romantic-bird-matte-lip-gloss",
+    "sku": "MGY-059-05",
+    "name": "Romantic Bird Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 5",
+    "description": "Romantic Bird Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/42-matte-lipgloss.webp",
+    "gallery": [
+      "/assets/products/white/42-matte-lipgloss.webp"
+    ],
+    "alt": "Romantic Bird Matte Lip Gloss"
+  },
+  {
+    "handle": "romantic-bird-matte-lip-gloss",
+    "sku": "MGY-059-06",
+    "name": "Romantic Bird Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 6",
+    "description": "Romantic Bird Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/42-matte-lipgloss.webp",
+    "gallery": [
+      "/assets/products/white/42-matte-lipgloss.webp"
+    ],
+    "alt": "Romantic Bird Matte Lip Gloss"
+  },
+  {
+    "handle": "karite-chocolate-watery-lip-glaze",
+    "sku": "MGY-052-01",
+    "name": "Karite Chocolate Watery Lip Glaze",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "Chocolate",
+    "description": "Karite Chocolate Watery Lip Glaze (Chocolate). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/52-chocolate-watery-lip-glaze-chocolate-karite.webp",
+    "gallery": [
+      "/assets/products/white/52-chocolate-watery-lip-glaze-chocolate-karite.webp"
+    ],
+    "alt": "Karite Chocolate Watery Lip Glaze (Chocolate)"
+  },
+  {
+    "handle": "kiss-beauty-superstar-velvet-matte-lip-gloss",
+    "sku": "MGY-073-01",
+    "name": "Kiss Beauty Superstar Velvet Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 1",
+    "description": "Kiss Beauty Superstar Velvet Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp",
+    "gallery": [
+      "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp"
+    ],
+    "alt": "Kiss Beauty Superstar Velvet Matte Lip Gloss"
+  },
+  {
+    "handle": "kiss-beauty-superstar-velvet-matte-lip-gloss",
+    "sku": "MGY-073-02",
+    "name": "Kiss Beauty Superstar Velvet Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 2",
+    "description": "Kiss Beauty Superstar Velvet Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp",
+    "gallery": [
+      "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp"
+    ],
+    "alt": "Kiss Beauty Superstar Velvet Matte Lip Gloss"
+  },
+  {
+    "handle": "kiss-beauty-superstar-velvet-matte-lip-gloss",
+    "sku": "MGY-073-03",
+    "name": "Kiss Beauty Superstar Velvet Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 3",
+    "description": "Kiss Beauty Superstar Velvet Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp",
+    "gallery": [
+      "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp"
+    ],
+    "alt": "Kiss Beauty Superstar Velvet Matte Lip Gloss"
+  },
+  {
+    "handle": "kiss-beauty-superstar-velvet-matte-lip-gloss",
+    "sku": "MGY-073-04",
+    "name": "Kiss Beauty Superstar Velvet Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 4",
+    "description": "Kiss Beauty Superstar Velvet Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp",
+    "gallery": [
+      "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp"
+    ],
+    "alt": "Kiss Beauty Superstar Velvet Matte Lip Gloss"
+  },
+  {
+    "handle": "kiss-beauty-superstar-velvet-matte-lip-gloss",
+    "sku": "MGY-073-05",
+    "name": "Kiss Beauty Superstar Velvet Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 5",
+    "description": "Kiss Beauty Superstar Velvet Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp",
+    "gallery": [
+      "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp"
+    ],
+    "alt": "Kiss Beauty Superstar Velvet Matte Lip Gloss"
+  },
+  {
+    "handle": "kiss-beauty-superstar-velvet-matte-lip-gloss",
+    "sku": "MGY-073-06",
+    "name": "Kiss Beauty Superstar Velvet Matte Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 450,
+    "option": "Shade",
+    "label": "Tray position 6",
+    "description": "Kiss Beauty Superstar Velvet Matte Lip Gloss. Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp",
+    "gallery": [
+      "/assets/products/white/64-kiss-beauty-lipgloss-velvet-single.webp"
+    ],
+    "alt": "Kiss Beauty Superstar Velvet Matte Lip Gloss"
+  },
+  {
+    "handle": "karite-shiny-glow-moisturizing-lip-gloss",
+    "sku": "MGY-071-01",
+    "name": "Karite Shiny Glow Moisturizing Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "01 / 15ml",
+    "description": "Karite Shiny Glow Moisturizing Lip Gloss (01, 15ml). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/80-shiny-lip-gloss-karite.webp",
+    "gallery": [
+      "/assets/products/white/80-shiny-lip-gloss-karite.webp"
+    ],
+    "alt": "Karite Shiny Glow Moisturizing Lip Gloss"
+  },
+  {
+    "handle": "karite-shiny-glow-moisturizing-lip-gloss",
+    "sku": "MGY-071-02",
+    "name": "Karite Shiny Glow Moisturizing Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "02 / 15ml",
+    "description": "Karite Shiny Glow Moisturizing Lip Gloss (02, 15ml). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/80-shiny-lip-gloss-karite.webp",
+    "gallery": [
+      "/assets/products/white/80-shiny-lip-gloss-karite.webp"
+    ],
+    "alt": "Karite Shiny Glow Moisturizing Lip Gloss"
+  },
+  {
+    "handle": "karite-shiny-glow-moisturizing-lip-gloss",
+    "sku": "MGY-071-03",
+    "name": "Karite Shiny Glow Moisturizing Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "03 / 15ml",
+    "description": "Karite Shiny Glow Moisturizing Lip Gloss (03, 15ml). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/80-shiny-lip-gloss-karite.webp",
+    "gallery": [
+      "/assets/products/white/80-shiny-lip-gloss-karite.webp"
+    ],
+    "alt": "Karite Shiny Glow Moisturizing Lip Gloss"
+  },
+  {
+    "handle": "karite-shiny-glow-moisturizing-lip-gloss",
+    "sku": "MGY-071-04",
+    "name": "Karite Shiny Glow Moisturizing Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "04 / 15ml",
+    "description": "Karite Shiny Glow Moisturizing Lip Gloss (04, 15ml). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/80-shiny-lip-gloss-karite.webp",
+    "gallery": [
+      "/assets/products/white/80-shiny-lip-gloss-karite.webp"
+    ],
+    "alt": "Karite Shiny Glow Moisturizing Lip Gloss"
+  },
+  {
+    "handle": "karite-shiny-glow-moisturizing-lip-gloss",
+    "sku": "MGY-071-05",
+    "name": "Karite Shiny Glow Moisturizing Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "05 / 15ml",
+    "description": "Karite Shiny Glow Moisturizing Lip Gloss (05, 15ml). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/80-shiny-lip-gloss-karite.webp",
+    "gallery": [
+      "/assets/products/white/80-shiny-lip-gloss-karite.webp"
+    ],
+    "alt": "Karite Shiny Glow Moisturizing Lip Gloss"
+  },
+  {
+    "handle": "karite-shiny-glow-moisturizing-lip-gloss",
+    "sku": "MGY-071-06",
+    "name": "Karite Shiny Glow Moisturizing Lip Gloss",
+    "category": "Makeup",
+    "type": "Lip gloss",
+    "price": 550,
+    "option": "Shade",
+    "label": "06 / 15ml",
+    "description": "Karite Shiny Glow Moisturizing Lip Gloss (06, 15ml). Sweep over lips alone or layer over lipstick.",
+    "image": "/assets/products/white/80-shiny-lip-gloss-karite.webp",
+    "gallery": [
+      "/assets/products/white/80-shiny-lip-gloss-karite.webp"
+    ],
+    "alt": "Karite Shiny Glow Moisturizing Lip Gloss"
+  },
+  {
+    "handle": "romantic-tale-twinkle-glossy-lip-oil",
+    "sku": "MGY-061-01",
+    "name": "Romantic Tale Twinkle Glossy Lip Oil",
+    "category": "Makeup",
+    "type": "Lip oils",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Romantic Tale Twinkle Glossy Lip Oil. Apply a thin coat to bare lips for a glossy finish.",
+    "image": "/assets/products/white/61-glossy-lip-oil-twinkle.webp",
+    "gallery": [
+      "/assets/products/white/61-glossy-lip-oil-twinkle.webp"
+    ],
+    "alt": "Romantic Tale Twinkle Glossy Lip Oil"
+  },
+  {
+    "handle": "febble-hydration-lip-butter-balm",
+    "sku": "MGY-067-01",
+    "name": "Febble Hydration Lip Butter Balm",
+    "category": "Makeup",
+    "type": "Lip balms",
+    "price": 400,
+    "option": "Flavour",
+    "label": "Dark Chocolate / 10.8g",
+    "description": "Febble Hydration Lip Butter Balm (Dark Chocolate, 10.8g). Smooth over lips and reapply as desired.",
+    "image": "/assets/products/white/68-hydration-lip-butter-balm.webp",
+    "gallery": [
+      "/assets/products/white/68-hydration-lip-butter-balm.webp"
+    ],
+    "alt": "Febble Hydration Lip Butter Balm"
+  },
+  {
+    "handle": "febble-hydration-lip-butter-balm",
+    "sku": "MGY-067-02",
+    "name": "Febble Hydration Lip Butter Balm",
+    "category": "Makeup",
+    "type": "Lip balms",
+    "price": 400,
+    "option": "Flavour",
+    "label": "Cappuccino / 10.8g",
+    "description": "Febble Hydration Lip Butter Balm (Cappuccino, 10.8g). Smooth over lips and reapply as desired.",
+    "image": "/assets/products/white/68-hydration-lip-butter-balm.webp",
+    "gallery": [
+      "/assets/products/white/68-hydration-lip-butter-balm.webp"
+    ],
+    "alt": "Febble Hydration Lip Butter Balm"
+  },
+  {
+    "handle": "febble-hydration-lip-butter-balm",
+    "sku": "MGY-067-03",
+    "name": "Febble Hydration Lip Butter Balm",
+    "category": "Makeup",
+    "type": "Lip balms",
+    "price": 400,
+    "option": "Flavour",
+    "label": "Vanilla Swirl / 10.8g",
+    "description": "Febble Hydration Lip Butter Balm (Vanilla Swirl, 10.8g). Smooth over lips and reapply as desired.",
+    "image": "/assets/products/white/68-hydration-lip-butter-balm.webp",
+    "gallery": [
+      "/assets/products/white/68-hydration-lip-butter-balm.webp"
+    ],
+    "alt": "Febble Hydration Lip Butter Balm"
+  },
+  {
+    "handle": "febble-hydration-lip-butter-balm",
+    "sku": "MGY-067-04",
+    "name": "Febble Hydration Lip Butter Balm",
+    "category": "Makeup",
+    "type": "Lip balms",
+    "price": 400,
+    "option": "Flavour",
+    "label": "Caramel / 10.8g",
+    "description": "Febble Hydration Lip Butter Balm (Caramel, 10.8g). Smooth over lips and reapply as desired.",
+    "image": "/assets/products/white/68-hydration-lip-butter-balm.webp",
+    "gallery": [
+      "/assets/products/white/68-hydration-lip-butter-balm.webp"
+    ],
+    "alt": "Febble Hydration Lip Butter Balm"
+  },
+  {
+    "handle": "febble-hydration-lip-butter-balm",
+    "sku": "MGY-067-05",
+    "name": "Febble Hydration Lip Butter Balm",
+    "category": "Makeup",
+    "type": "Lip balms",
+    "price": 400,
+    "option": "Flavour",
+    "label": "Popcorn / 10.8g",
+    "description": "Febble Hydration Lip Butter Balm (Popcorn, 10.8g). Smooth over lips and reapply as desired.",
+    "image": "/assets/products/white/68-hydration-lip-butter-balm.webp",
+    "gallery": [
+      "/assets/products/white/68-hydration-lip-butter-balm.webp"
+    ],
+    "alt": "Febble Hydration Lip Butter Balm"
+  },
+  {
+    "handle": "febble-hydration-lip-butter-balm",
+    "sku": "MGY-067-06",
+    "name": "Febble Hydration Lip Butter Balm",
+    "category": "Makeup",
+    "type": "Lip balms",
+    "price": 400,
+    "option": "Flavour",
+    "label": "Toasted Milk / 10.8g",
+    "description": "Febble Hydration Lip Butter Balm (Toasted Milk, 10.8g). Smooth over lips and reapply as desired.",
+    "image": "/assets/products/white/68-hydration-lip-butter-balm.webp",
+    "gallery": [
+      "/assets/products/white/68-hydration-lip-butter-balm.webp"
+    ],
+    "alt": "Febble Hydration Lip Butter Balm"
+  },
+  {
+    "handle": "kiko-milano-unlimited-stylo-lipstick",
+    "sku": "MGY-066-01",
+    "name": "KIKO Milano Unlimited Stylo Lipstick",
+    "category": "Makeup",
+    "type": "Lipstick",
+    "price": 650,
+    "option": "Shade",
+    "label": "01 / 1.4g",
+    "description": "KIKO Milano Unlimited Stylo Lipstick (01, 1.4g). Trace the lip contour and fill in from the centre.",
+    "image": "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp",
+    "gallery": [
+      "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp"
+    ],
+    "alt": "KIKO Milano Unlimited Stylo Lipstick"
+  },
+  {
+    "handle": "kiko-milano-unlimited-stylo-lipstick",
+    "sku": "MGY-066-02",
+    "name": "KIKO Milano Unlimited Stylo Lipstick",
+    "category": "Makeup",
+    "type": "Lipstick",
+    "price": 650,
+    "option": "Shade",
+    "label": "02 / 1.4g",
+    "description": "KIKO Milano Unlimited Stylo Lipstick (02, 1.4g). Trace the lip contour and fill in from the centre.",
+    "image": "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp",
+    "gallery": [
+      "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp"
+    ],
+    "alt": "KIKO Milano Unlimited Stylo Lipstick"
+  },
+  {
+    "handle": "kiko-milano-unlimited-stylo-lipstick",
+    "sku": "MGY-066-03",
+    "name": "KIKO Milano Unlimited Stylo Lipstick",
+    "category": "Makeup",
+    "type": "Lipstick",
+    "price": 650,
+    "option": "Shade",
+    "label": "03 / 1.4g",
+    "description": "KIKO Milano Unlimited Stylo Lipstick (03, 1.4g). Trace the lip contour and fill in from the centre.",
+    "image": "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp",
+    "gallery": [
+      "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp"
+    ],
+    "alt": "KIKO Milano Unlimited Stylo Lipstick"
+  },
+  {
+    "handle": "kiko-milano-unlimited-stylo-lipstick",
+    "sku": "MGY-066-04",
+    "name": "KIKO Milano Unlimited Stylo Lipstick",
+    "category": "Makeup",
+    "type": "Lipstick",
+    "price": 650,
+    "option": "Shade",
+    "label": "06 / 1.4g",
+    "description": "KIKO Milano Unlimited Stylo Lipstick (06, 1.4g). Trace the lip contour and fill in from the centre.",
+    "image": "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp",
+    "gallery": [
+      "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp"
+    ],
+    "alt": "KIKO Milano Unlimited Stylo Lipstick"
+  },
+  {
+    "handle": "kiko-milano-unlimited-stylo-lipstick",
+    "sku": "MGY-066-05",
+    "name": "KIKO Milano Unlimited Stylo Lipstick",
+    "category": "Makeup",
+    "type": "Lipstick",
+    "price": 650,
+    "option": "Shade",
+    "label": "12 / 1.4g",
+    "description": "KIKO Milano Unlimited Stylo Lipstick (12, 1.4g). Trace the lip contour and fill in from the centre.",
+    "image": "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp",
+    "gallery": [
+      "/assets/products/white/53-stylo-lipstick-kiko-multiple.webp"
+    ],
+    "alt": "KIKO Milano Unlimited Stylo Lipstick"
+  },
+  {
+    "handle": "kiss-beauty-lasting-eyeliner",
+    "sku": "MGY-056-01",
+    "name": "Kiss Beauty Lasting Eyeliner",
+    "category": "Makeup",
+    "type": "Eyeliner",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Kiss Beauty Lasting Eyeliner. Draw along the upper lash line in short strokes.",
+    "image": "/assets/products/white/56-lasting-eyeline-kiss-beauty.webp",
+    "gallery": [
+      "/assets/products/white/56-lasting-eyeline-kiss-beauty.webp"
+    ],
+    "alt": "Kiss Beauty Lasting Eyeliner"
+  },
+  {
+    "handle": "karite-smooth-tattoo-eyeliner",
+    "sku": "MGY-078-01",
+    "name": "Karite Smooth Tattoo Eyeliner",
+    "category": "Makeup",
+    "type": "Eyeliner",
+    "price": 350,
+    "option": "",
+    "label": "Single",
+    "description": "Karite Smooth Tattoo Eyeliner. Draw along the upper lash line in short strokes.",
+    "image": "/assets/products/white/78-smooth-eyeliner-tatoo-karite.webp",
+    "gallery": [
+      "/assets/products/white/78-smooth-eyeliner-tatoo-karite.webp"
+    ],
+    "alt": "Karite Smooth Tattoo Eyeliner"
+  },
+  {
+    "handle": "dodo-girl-18-colour-eyeshadow-palette",
+    "sku": "MGY-054-01",
+    "name": "Dodo Girl 18-Colour Eyeshadow Palette",
+    "category": "Makeup",
+    "type": "Eyeshadow",
+    "price": 950,
+    "option": "",
+    "label": "Single",
+    "description": "Dodo Girl 18-Colour Eyeshadow Palette. Blend the shades over the eyelids with a brush.",
+    "image": "/assets/products/white/54-18-eye-shadow-palette-dodo-girl.webp",
+    "gallery": [
+      "/assets/products/white/54-18-eye-shadow-palette-dodo-girl.webp"
+    ],
+    "alt": "Dodo Girl 18-Colour Eyeshadow Palette"
+  },
+  {
+    "handle": "charming-all-in-one-makeup-palette",
+    "sku": "MGY-077-01",
+    "name": "Charming All-in-One Makeup Palette",
+    "category": "Makeup",
+    "type": "Makeup palettes",
+    "price": 1800,
+    "option": "",
+    "label": "Single",
+    "description": "Charming All-in-One Makeup Palette. Use separate brushes for each product in the palette.",
+    "image": "/assets/products/white/77-charming-make-up-set-all-in-one-makeup-palette.webp",
+    "gallery": [
+      "/assets/products/white/77-charming-make-up-set-all-in-one-makeup-palette.webp"
+    ],
+    "alt": "Charming All-in-One Makeup Palette"
+  },
+  {
+    "handle": "pastel-makeup-sponge-set",
+    "sku": "MGY-060-01",
+    "name": "Pastel Makeup Sponge Set",
+    "category": "Beauty Tools",
+    "type": "Makeup sponges",
+    "price": 350,
+    "option": "Pack Size",
+    "label": "3-Pack",
+    "description": "Pastel Makeup Sponge Set (3-Pack). Dab product onto skin to blend. Wash after use and air-dry.",
+    "image": "/assets/products/white/60-make-up-sponges-powder-puff.webp",
+    "gallery": [
+      "/assets/products/white/60-make-up-sponges-powder-puff.webp"
+    ],
+    "alt": "Pastel Makeup Sponge Set (3-Pack)"
+  },
+  {
+    "handle": "powder-puff-makeup-sponge-set",
+    "sku": "MGY-069-01",
+    "name": "Powder Puff Makeup Sponge Set",
+    "category": "Beauty Tools",
+    "type": "Makeup sponges",
+    "price": 350,
+    "option": "Pack Size",
+    "label": "3-Pack",
+    "description": "Powder Puff Makeup Sponge Set (3-Pack). Dab product onto skin to blend. Wash after use and air-dry.",
+    "image": "/assets/products/white/69-make-up-sponge-generic.webp",
+    "gallery": [
+      "/assets/products/white/69-make-up-sponge-generic.webp"
+    ],
+    "alt": "Powder Puff Makeup Sponge Set (3-Pack)"
+  },
+  {
+    "handle": "lanell-super-bond-hair-bonding-glue",
+    "sku": "MGY-074-01",
+    "name": "Lanell Super Bond Hair Bonding Glue",
+    "category": "Hair Care",
+    "type": "Hair adhesives",
+    "price": 300,
+    "option": "Volume",
+    "label": "30ml",
+    "description": "Lanell Super Bond Hair Bonding Glue (30ml). Use for hair bonding according to the bottle instructions.",
+    "image": "/assets/products/white/74-hair-bonding-glue.webp",
+    "gallery": [
+      "/assets/products/white/74-hair-bonding-glue.webp"
+    ],
+    "alt": "Lanell Super Bond Hair Bonding Glue (30ml)"
+  },
+  {
+    "handle": "giorgio-armani-si-passione-intense",
+    "sku": "MGY-118-01",
+    "name": "Giorgio Armani Sì Passione Intense",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Giorgio Armani Sì Passione Intense · Eau de parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/giorgio-armani-si-passione-intense-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/giorgio-armani-si-passione-intense-100ml.webp"
+    ],
+    "alt": "Giorgio Armani Sì Passione Intense 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "mcm-onyx",
+    "sku": "MGY-119-01",
+    "name": "MCM Onyx",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 2600,
+    "option": "Volume",
+    "label": "75ml",
+    "description": "MCM Onyx · Eau de parfum · 75ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/mcm-onyx-75ml.webp",
+    "gallery": [
+      "/assets/products/preview/mcm-onyx-75ml.webp"
+    ],
+    "alt": "MCM Onyx 75ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "rabanne-million-gold-intense",
+    "sku": "MGY-120-01",
+    "name": "Rabanne Million Gold Intense",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "",
+    "label": "Single",
+    "description": "Rabanne Million Gold Intense · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/rabanne-million-gold-intense.webp",
+    "gallery": [
+      "/assets/products/preview/rabanne-million-gold-intense.webp"
+    ],
+    "alt": "Rabanne Million Gold Intense fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "giorgio-armani-my-way",
+    "sku": "MGY-121-01",
+    "name": "Giorgio Armani My Way",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 2950,
+    "option": "",
+    "label": "Single",
+    "description": "Giorgio Armani My Way · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/giorgio-armani-my-way.webp",
+    "gallery": [
+      "/assets/products/preview/giorgio-armani-my-way.webp"
+    ],
+    "alt": "Giorgio Armani My Way fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "carolina-herrera-good-girl-blush-elixir",
+    "sku": "MGY-122-01",
+    "name": "Carolina Herrera Good Girl Blush Elixir",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "Volume",
+    "label": "80ml",
+    "description": "Carolina Herrera Good Girl Blush Elixir · Eau de parfum · 80ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/carolina-herrera-good-girl-blush-elixir-80ml.webp",
+    "gallery": [
+      "/assets/products/preview/carolina-herrera-good-girl-blush-elixir-80ml.webp"
+    ],
+    "alt": "Carolina Herrera Good Girl Blush Elixir 80ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "dior-miss-dior-blooming-bouquet",
+    "sku": "MGY-123-01",
+    "name": "Dior Miss Dior Blooming Bouquet",
+    "category": "Fragrance",
+    "type": "Perfume",
+    "price": 2950,
+    "option": "",
+    "label": "Single",
+    "description": "Dior Miss Dior Blooming Bouquet. Spray lightly on pulse points.",
+    "image": "/assets/products/white/dior-miss-dior-blooming-bouquet.webp",
+    "gallery": [
+      "/assets/products/white/dior-miss-dior-blooming-bouquet.webp"
+    ],
+    "alt": "Dior Miss Dior Blooming Bouquet fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "valentino-uomo-born-in-roma-intense",
+    "sku": "MGY-124-01",
+    "name": "Valentino Uomo Born in Roma Intense",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Valentino Uomo Born in Roma Intense · Eau de parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/valentino-uomo-born-in-roma-intense-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/valentino-uomo-born-in-roma-intense-100ml.webp"
+    ],
+    "alt": "Valentino Uomo Born in Roma Intense 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "giorgio-armani-armani-code-parfum",
+    "sku": "MGY-125-01",
+    "name": "Giorgio Armani Code Parfum",
+    "category": "Fragrance",
+    "type": "Parfum",
+    "price": 3150,
+    "option": "",
+    "label": "Single",
+    "description": "Giorgio Armani Code Parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/giorgio-armani-armani-code-parfum.webp",
+    "gallery": [
+      "/assets/products/preview/giorgio-armani-armani-code-parfum.webp"
+    ],
+    "alt": "Giorgio Armani Code Parfum fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "mcm-collectors-edition",
+    "sku": "MGY-126-01",
+    "name": "MCM Collector's Edition",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 2700,
+    "option": "Volume",
+    "label": "75ml",
+    "description": "MCM Collector's Edition · Eau de parfum · 75ml. Spray lightly on pulse points.",
+    "image": "/assets/products/white/mcm-collectors-edition-75ml.webp",
+    "gallery": [
+      "/assets/products/white/mcm-collectors-edition-75ml.webp"
+    ],
+    "alt": "MCM Collector's Edition 75ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "rabanne-million-gold-for-her",
+    "sku": "MGY-127-01",
+    "name": "Rabanne Million Gold for Her",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "",
+    "label": "Single",
+    "description": "Rabanne Million Gold for Her · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/rabanne-million-gold-for-her.webp",
+    "gallery": [
+      "/assets/products/preview/rabanne-million-gold-for-her.webp"
+    ],
+    "alt": "Rabanne Million Gold for Her fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "dior-sauvage",
+    "sku": "MGY-129-01",
+    "name": "Dior Sauvage",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "",
+    "label": "Single",
+    "description": "Dior Sauvage · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/dior-sauvage.webp",
+    "gallery": [
+      "/assets/products/preview/dior-sauvage.webp"
+    ],
+    "alt": "Dior Sauvage fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "chanel-coco-mademoiselle",
+    "sku": "MGY-130-01",
+    "name": "Chanel Coco Mademoiselle",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3400,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Chanel Coco Mademoiselle · Eau de parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/chanel-coco-mademoiselle-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/chanel-coco-mademoiselle-100ml.webp"
+    ],
+    "alt": "Chanel Coco Mademoiselle 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "creed-aventus",
+    "sku": "MGY-131-01",
+    "name": "Creed Aventus",
+    "category": "Fragrance",
+    "type": "Perfume",
+    "price": 3900,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Creed Aventus · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/creed-aventus-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/creed-aventus-100ml.webp"
+    ],
+    "alt": "Creed Aventus 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "lancome-la-nuit-tresor-le-parfum",
+    "sku": "MGY-132-01",
+    "name": "Lancôme La Nuit Trésor Le Parfum",
+    "category": "Fragrance",
+    "type": "Parfum",
+    "price": 3100,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Lancôme La Nuit Trésor Le Parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/lancome-la-nuit-tresor-le-parfum-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/lancome-la-nuit-tresor-le-parfum-100ml.webp"
+    ],
+    "alt": "Lancôme La Nuit Trésor Le Parfum 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "hugo-boss-boss-bottled",
+    "sku": "MGY-133-01",
+    "name": "Hugo Boss Boss Bottled",
+    "category": "Fragrance",
+    "type": "Perfume",
+    "price": 2700,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Hugo Boss Boss Bottled · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/hugo-boss-boss-bottled-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/hugo-boss-boss-bottled-100ml.webp"
+    ],
+    "alt": "Hugo Boss Boss Bottled 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "hugo-boss-hugo-man",
+    "sku": "MGY-134-01",
+    "name": "Hugo Boss Hugo Man",
+    "category": "Fragrance",
+    "type": "Perfume",
+    "price": 3000,
+    "option": "Volume",
+    "label": "150ml",
+    "description": "Hugo Boss Hugo Man · 150ml. Spray lightly on pulse points.",
+    "image": "/assets/products/white/hugo-boss-hugo-man-150ml.webp",
+    "gallery": [
+      "/assets/products/white/hugo-boss-hugo-man-150ml.webp"
+    ],
+    "alt": "Hugo Boss Hugo Man 150ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "gucci-flora-gorgeous-gardenia-intense",
+    "sku": "MGY-135-01",
+    "name": "Gucci Flora Gorgeous Gardenia Intense",
+    "category": "Fragrance",
+    "type": "Perfume",
+    "price": 3300,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Gucci Flora Gorgeous Gardenia Intense · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/gucci-flora-gorgeous-gardenia-intense-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/gucci-flora-gorgeous-gardenia-intense-100ml.webp"
+    ],
+    "alt": "Gucci Flora Gorgeous Gardenia Intense 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "yves-saint-laurent-la-nuit-de-lhomme",
+    "sku": "MGY-136-01",
+    "name": "Yves Saint Laurent La Nuit de L'Homme",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3100,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Yves Saint Laurent La Nuit de L'Homme · Eau de parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/yves-saint-laurent-la-nuit-de-lhomme-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/yves-saint-laurent-la-nuit-de-lhomme-100ml.webp"
+    ],
+    "alt": "Yves Saint Laurent La Nuit de L'Homme 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "dior-jadore",
+    "sku": "MGY-137-01",
+    "name": "Dior J'adore",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "",
+    "label": "Single",
+    "description": "Dior J'adore · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/dior-jadore.webp",
+    "gallery": [
+      "/assets/products/preview/dior-jadore.webp"
+    ],
+    "alt": "Dior J'adore fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "prada-paradoxe",
+    "sku": "MGY-138-01",
+    "name": "Prada Paradoxe",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3150,
+    "option": "Volume",
+    "label": "90ml",
+    "description": "Prada Paradoxe · Eau de parfum · 90ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/prada-paradoxe-90ml.webp",
+    "gallery": [
+      "/assets/products/preview/prada-paradoxe-90ml.webp"
+    ],
+    "alt": "Prada Paradoxe 90ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "dolce-gabbana-devotion",
+    "sku": "MGY-139-01",
+    "name": "Dolce & Gabbana Devotion",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3000,
+    "option": "",
+    "label": "Single",
+    "description": "Dolce & Gabbana Devotion · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/dolce-gabbana-devotion.webp",
+    "gallery": [
+      "/assets/products/preview/dolce-gabbana-devotion.webp"
+    ],
+    "alt": "Dolce & Gabbana Devotion fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "chanel-chance",
+    "sku": "MGY-140-01",
+    "name": "Chanel Chance",
+    "category": "Fragrance",
+    "type": "Eau de toilette",
+    "price": 3000,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Chanel Chance · Eau de toilette · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/chanel-chance-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/chanel-chance-100ml.webp"
+    ],
+    "alt": "Chanel Chance 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "chloe-love-story",
+    "sku": "MGY-141-01",
+    "name": "Chloé Love Story",
+    "category": "Fragrance",
+    "type": "Eau de toilette",
+    "price": 2800,
+    "option": "Volume",
+    "label": "75ml",
+    "description": "Chloé Love Story · Eau de toilette · 75ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/chloe-love-story-75ml.webp",
+    "gallery": [
+      "/assets/products/preview/chloe-love-story-75ml.webp"
+    ],
+    "alt": "Chloé Love Story 75ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "valentino-donna-born-in-roma-intense",
+    "sku": "MGY-142-01",
+    "name": "Valentino Donna Born in Roma Intense",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Valentino Donna Born in Roma Intense · Eau de parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/valentino-donna-born-in-roma-intense-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/valentino-donna-born-in-roma-intense-100ml.webp"
+    ],
+    "alt": "Valentino Donna Born in Roma Intense 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "dior-fahrenheit",
+    "sku": "MGY-143-01",
+    "name": "Dior Fahrenheit",
+    "category": "Fragrance",
+    "type": "Perfume",
+    "price": 2900,
+    "option": "",
+    "label": "Single",
+    "description": "Dior Fahrenheit. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/dior-fahrenheit.webp",
+    "gallery": [
+      "/assets/products/preview/dior-fahrenheit.webp"
+    ],
+    "alt": "Dior Fahrenheit fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "yves-saint-laurent-black-opium",
+    "sku": "MGY-144-01",
+    "name": "Yves Saint Laurent Black Opium",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3200,
+    "option": "Volume",
+    "label": "90ml",
+    "description": "Yves Saint Laurent Black Opium · Eau de parfum · 90ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/yves-saint-laurent-black-opium-90ml.webp",
+    "gallery": [
+      "/assets/products/preview/yves-saint-laurent-black-opium-90ml.webp"
+    ],
+    "alt": "Yves Saint Laurent Black Opium 90ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "kayali-vanilla-28",
+    "sku": "MGY-145-01",
+    "name": "Kayali Vanilla 28",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3300,
+    "option": "Volume",
+    "label": "100ml",
+    "description": "Kayali Vanilla 28 · Eau de parfum · 100ml. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/kayali-vanilla-28-100ml.webp",
+    "gallery": [
+      "/assets/products/preview/kayali-vanilla-28-100ml.webp"
+    ],
+    "alt": "Kayali Vanilla 28 100ml fragrance box",
+    "newArrival": true
+  },
+  {
+    "handle": "dior-hypnotic-poison",
+    "sku": "MGY-146-01",
+    "name": "Dior Hypnotic Poison",
+    "category": "Fragrance",
+    "type": "Eau de parfum",
+    "price": 3050,
+    "option": "",
+    "label": "Single",
+    "description": "Dior Hypnotic Poison · Eau de parfum. Spray lightly on pulse points.",
+    "image": "/assets/products/preview/dior-hypnotic-poison.webp",
+    "gallery": [
+      "/assets/products/preview/dior-hypnotic-poison.webp"
+    ],
+    "alt": "Dior Hypnotic Poison fragrance box",
+    "newArrival": true
+  }
+]

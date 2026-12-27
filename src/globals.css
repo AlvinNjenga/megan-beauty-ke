@@ -134,21 +134,6 @@ a:hover {
 .skip-link:focus {
   top: 12px;
 }
-.announcement {
-  min-height: 38px;
-  background: var(--petal);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: var(--text-small);
-  gap: 64px;
-  padding: 6px 20px;
-}
-.announcement a {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
 .header {
   background: var(--paper);
   position: sticky;
@@ -396,7 +381,6 @@ a:hover {
   bottom: 30px;
   background: var(--paper);
   padding: 8px;
-  transform: rotate(5deg);
   box-shadow: 0 10px 30px #30172730;
 }
 .hero-inset img {
@@ -508,6 +492,7 @@ a:hover {
 }
 .product-rail {
   display: grid;
+  grid-template-rows: repeat(6, auto);
   grid-auto-flow: column;
   grid-auto-columns: calc((100% - 72px) / 4);
   gap: 24px;
@@ -520,22 +505,29 @@ a:hover {
 .product-rail::-webkit-scrollbar {
   display: none;
 }
+/* Share image, metadata, name, price, action and expanded options per row. */
 .product-card {
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  row-gap: 0;
   min-width: 0;
   scroll-snap-align: start;
 }
 .product-photo {
-  background: #f4e9ed;
+  background: white;
   position: relative;
   overflow: hidden;
 }
 .product-photo > a {
   display: block;
+  aspect-ratio: 4 / 5;
 }
 .product-photo img {
-  aspect-ratio: 4/5;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 .badge {
   position: absolute;
@@ -567,49 +559,71 @@ a:hover {
   stroke: var(--ink);
 }
 .quick-add {
-  position: absolute;
-  bottom: 12px;
-  left: 12px;
-  right: 12px;
-  background: var(--paper);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 14px;
+  padding: 10px 8px;
+  border: 1px solid var(--ink);
   font-size: var(--text-small);
   font-weight: 600;
-  min-height: 44px;
-  padding: 10px 14px;
-  line-height: 1.4;
-  opacity: 0;
-  transform: translateY(8px);
-  transition:
-    opacity 0.2s,
-    transform 0.2s;
+  transition: background-color .2s;
 }
-.product-photo:hover .quick-add,
-.product-photo:focus-within .quick-add {
-  opacity: 1;
-  transform: none;
+.product-card[data-category="Makeup"] { --category-tint: #fce4ef; }
+.product-card[data-category="Skincare"] { --category-tint: #e4f3ec; }
+.product-card[data-category="Fragrance"] { --category-tint: #eee6fa; }
+.product-card[data-category="Body Care"] { --category-tint: #fcebdd; }
+.product-card[data-category="Beauty Tools"] { --category-tint: #e2effc; }
+.product-card[data-category="Hair Care"] { --category-tint: #fae3df; }
+.product-card[data-category="Wellness"] { --category-tint: #fcf2cb; }
+
+.category-label,
+.quick-add:is(:hover, :focus-visible, :active, [aria-expanded="true"]),
+.card-option-buttons button[aria-pressed="false"]:is(:hover, :focus-visible),
+.card-options .button:enabled:is(:hover, :focus-visible) {
+  background-color: var(--category-tint, var(--blush));
+  color: var(--ink);
+}
+.category-label {
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
 }
 .product-meta {
+  align-content: start;
+  align-items: center;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 2px 8px;
+  gap: 5px 8px;
   margin-top: 16px;
   color: var(--muted);
   font-size: var(--text-small);
   line-height: 1.5;
 }
 .product-title {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 0;
   font-size: var(--text-product);
   margin-top: 5px;
   line-height: 1.4;
 }
 .product-title > a {
   font-weight: 500;
-  display: block;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
   overflow-wrap: anywhere;
 }
 .product-title > span {
@@ -994,10 +1008,6 @@ a:hover {
   gap: 28px 18px;
   margin-top: 26px;
 }
-.saved-grid .quick-add {
-  opacity: 1;
-  transform: none;
-}
 .saved-grid .product-meta {
   display: block;
 }
@@ -1019,14 +1029,36 @@ a:hover {
   align-items: center;
 }
 .collection-intro {
-  padding: 40px calc(var(--gutter) + 24px);
-  background: var(--petal);
-  display: flex;
+  --tint: #f59fce;
+  --light: #ffe4f3;
+  background: radial-gradient(ellipse at 74% 52%, #ffffff85, transparent 33%),
+    linear-gradient(108deg, var(--light), var(--tint));
+  display: grid;
+  grid-template-columns: 46% 54%;
   align-items: center;
-  justify-content: space-between;
-  gap: 48px;
-  min-height: 310px;
+  overflow: hidden;
 }
+.collection-intro[data-collection="fragrance"] { --light: #f8e7ff; --tint: #bca2ed; }
+.collection-intro[data-collection="skincare"] { --light: #fff6ed; --tint: #eec3a9; }
+.collection-intro[data-collection="beauty-tools"] { --light: #eff7ff; --tint: #a5c8f5; }
+.collection-intro[data-collection="body-care"] { --light: #ffefdf; --tint: #ffb88e; }
+.collection-intro[data-collection="wellness"] { --light: #fffae7; --tint: #f7d576; }
+.collection-intro[data-collection="hair-care"] { --light: #ffe8e9; --tint: #fa9f98; }
+.collection-intro[data-collection="new-in"] { --light: #ffe5f0; --tint: #ed86bc; }
+.collection-intro[data-collection="featured"] { --light: #ffe8e1; --tint: #ffa7c8; }
+.collection-intro > div {
+  padding: 32px 0 32px calc(var(--gutter) + 24px);
+  z-index: 1;
+}
+.collection-art {
+  width: 100%;
+  height: clamp(280px, 26vw, 420px);
+  overflow: visible;
+}
+.collection-art image {
+  filter: drop-shadow(6px 12px 9px #42102d40);
+}
+.ribbon-side { display: none; }
 .collection-intro h1 {
   font-size: clamp(60px, 7vw, 96px);
   margin-bottom: 22px;
@@ -1035,11 +1067,14 @@ a:hover {
   max-width: 45ch;
   font-size: 18px;
 }
-.collection-intro > img {
-  width: 280px;
-  height: 230px;
-  object-fit: cover;
-  transform: rotate(4deg);
+.category-tile img,
+.hero-inset img,
+.mega-feature img,
+.gallery-thumbs img,
+.bag-line > a img,
+.search-results img {
+  object-fit: contain;
+  background: white;
 }
 .collection-tabs {
   display: flex;
@@ -1154,10 +1189,11 @@ select {
   text-underline-offset: 4px;
   border-radius: 0;
 }
+.product-grid > .product-card { padding-bottom: clamp(32px, 4vw, 44px); }
 .product-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 44px 24px;
+  gap: 0 24px;
 }
 .product-detail {
   padding: 10px var(--gutter) 48px;
@@ -1170,12 +1206,12 @@ select {
 }
 .gallery-main {
   position: relative;
-  background: var(--blush);
+  background: white;
 }
 .gallery-main > img {
   width: 100%;
   aspect-ratio: 1/1.05;
-  object-fit: cover;
+  object-fit: contain;
 }
 .gallery-thumbs {
   display: flex;
@@ -1334,9 +1370,6 @@ select {
   .pairing-products {
     gap: 18px;
   }
-  .collection-intro > img {
-    width: 240px;
-  }
   .footer {
     gap: 24px;
   }
@@ -1356,12 +1389,7 @@ select {
     gap: 4%;
   }
 }
-@media (hover: none) {
-  .quick-add {
-    opacity: 1;
-    transform: none;
-  }
-}
+
 @media (max-width: 760px) {
   :root {
     --section-space: 56px;
@@ -1370,15 +1398,6 @@ select {
   }
   html {
     scroll-padding-top: 120px;
-  }
-  .announcement {
-    min-height: 34px;
-    font-size: 14px;
-    padding: 5px 10px;
-    text-align: center;
-  }
-  .announcement > a {
-    display: none;
   }
   .header-main {
     height: 86px;
@@ -1541,17 +1560,7 @@ select {
   .product-title span {
     margin-top: 6px;
   }
-  .quick-add {
-    opacity: 1;
-    transform: none;
-    font-size: 14px;
-    left: 8px;
-    right: 8px;
-    bottom: 8px;
-    padding: 10px 8px;
-    justify-content: center;
-    min-height: 44px;
-  }
+  .quick-add { font-size: 14px; }
   .quick-add svg {
     display: none;
   }
@@ -1722,33 +1731,17 @@ select {
     font-size: 14px;
   }
   .collection-intro {
-    padding: 30px 22px;
-    min-height: 260px;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 105px;
-    gap: 18px;
+    grid-template-columns: 100%;
+    text-align: center;
+    background: radial-gradient(ellipse at 50% 74%, #ffffff75, transparent 44%),
+      linear-gradient(var(--light), var(--tint));
   }
-  .collection-intro h1 {
-    font-size: clamp(48px, 13vw, 76px);
-    margin-bottom: 4px;
-    grid-column: 1 / -1;
-    overflow-wrap: anywhere;
-  }
-  .collection-intro > div {
-    display: contents;
-  }
-  .collection-intro p {
-    font-size: 16px;
-    max-width: 27ch;
-    grid-column: 1;
-    grid-row: 2;
-  }
-  .collection-intro > img {
-    width: 100%;
-    height: 160px;
-    grid-column: 2;
-    grid-row: 2;
-  }
+  .collection-intro > div { padding: 24px 16px 12px; }
+  .collection-intro h1 { font-size: clamp(42px, 11vw, 62px); margin-bottom: 8px; }
+  .collection-intro p { font-size: 16px; margin: 0 auto; }
+  .collection-art { height: min(58vw, 300px); }
+  .ribbon-top { display: none; }
+  .ribbon-side { display: inline; }
   .collection-tabs {
     justify-content: flex-start;
     gap: 24px;
@@ -1806,7 +1799,7 @@ select {
   }
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 34px 16px;
+    gap: 0 16px;
   }
   .applied-filters {
     gap: 8px;
@@ -1897,15 +1890,7 @@ select {
   .category-tile h3 svg {
     width: 18px;
   }
-  .collection-intro {
-    padding-inline: 20px;
-    gap: 12px;
-    grid-template-columns: minmax(0, 1fr) 76px;
-  }
-  .collection-intro > img {
-    width: 76px;
-    height: 150px;
-  }
+
   .collection-intro h1 {
     font-size: 44px;
   }
@@ -1928,9 +1913,6 @@ select {
   .saved-grid {
     grid-template-columns: 1fr;
   }
-  .saved-grid .product-photo img {
-    aspect-ratio: 1.2;
-  }
   .card-options {
     padding-inline: 8px;
   }
@@ -1947,3 +1929,33 @@ select {
     scroll-behavior: auto !important;
   }
 }
+
+.gallery-thumbs, .variants { flex-wrap: wrap; }
+.collection-tabs { justify-content: safe center; }
+.collection-tabs a:nth-child(4) { margin-left: 0; }
+.product-info, .product-gallery { min-width: 0; }
+
+.order-form, .order-form fieldset, .order-form label {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.order-form { padding: 22px 0; font-size: var(--text-small); }
+.order-form .text-link { justify-self: start; }
+.order-form fieldset { border: 0; padding: 0; margin: 0; }
+.order-form label { gap: 6px; }
+.order-form input:not([type=checkbox]) {
+  width: 100%;
+  border: 1px solid var(--line);
+  padding: 12px;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+}
+.order-form .order-consent { grid-template-columns: 18px 1fr; gap: 10px; align-items: start; }
+.order-consent input { width: 18px; height: 18px; accent-color: currentColor; }
+.order-row { display: flex; justify-content: space-between; gap: 12px; }
+.order-row strong { white-space: nowrap; }
+.order-row small { display: block; margin-top: 4px; }
+.order-row:has(b) { border-top: 1px solid var(--line); padding-top: 14px; }
+.order-form [role=alert] { color: #932c22; }

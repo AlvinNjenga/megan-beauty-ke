@@ -1,186 +1,53 @@
-export type Category = "Beauty" | "Jewellery" | "Accessories";
-export interface Product {
-  slug: string;
-  name: string;
-  category: Category;
-  type: string;
-  price: number;
-  image: string;
-  alternate: string;
-  variants: string[];
-  isNew: boolean;
-  favourite: boolean;
-}
-export const products: Product[] = [
-  {
-    slug: "pink-lip-gloss",
-    name: "Pink lip gloss",
-    category: "Beauty",
-    type: "Makeup",
-    price: 12,
-    image: "lips",
-    alternate: "makeup",
-    variants: ["Soft pink", "Rose", "Clear"],
-    isNew: true,
-    favourite: true,
-  },
-  {
-    slug: "gold-tone-hoops",
-    name: "Gold-tone hoop earrings",
-    category: "Jewellery",
-    type: "Earrings",
-    price: 18,
-    image: "earrings",
-    alternate: "jewellery",
-    variants: ["Gold tone", "Silver tone"],
-    isNew: true,
-    favourite: true,
-  },
-  {
-    slug: "everyday-face-oil",
-    name: "Face oil",
-    category: "Beauty",
-    type: "Skincare",
-    price: 16,
-    image: "skincare",
-    alternate: "makeup",
-    variants: ["30 ml", "50 ml"],
-    isNew: true,
-    favourite: false,
-  },
-  {
-    slug: "pendant-necklace",
-    name: "Pendant necklace",
-    category: "Jewellery",
-    type: "Necklaces",
-    price: 22,
-    image: "necklace",
-    alternate: "jewellery",
-    variants: ["Gold tone", "Silver tone"],
-    isNew: true,
-    favourite: true,
-  },
-  {
-    slug: "makeup-edit",
-    name: "Makeup selection",
-    category: "Beauty",
-    type: "Makeup",
-    price: 28,
-    image: "makeup",
-    alternate: "lips",
-    variants: ["Pink edit", "Neutral edit"],
-    isNew: false,
-    favourite: true,
-  },
-  {
-    slug: "jewellery-edit",
-    name: "Jewellery selection",
-    category: "Jewellery",
-    type: "Bracelets",
-    price: 26,
-    image: "jewellery",
-    alternate: "earrings",
-    variants: ["Gold tone", "Silver tone"],
-    isNew: false,
-    favourite: true,
-  },
-  {
-    slug: "lip-colour",
-    name: "Lip colour",
-    category: "Beauty",
-    type: "Makeup",
-    price: 10,
-    image: "lips",
-    alternate: "makeup",
-    variants: ["Rose", "Berry", "Peach"],
-    isNew: false,
-    favourite: false,
-  },
-  {
-    slug: "skincare-edit",
-    name: "Skincare selection",
-    category: "Beauty",
-    type: "Skincare",
-    price: 24,
-    image: "skincare",
-    alternate: "makeup",
-    variants: ["Small", "Large"],
-    isNew: false,
-    favourite: true,
-  },
+import stock from "./stock.json";
+
+const departments = [
+  ["Makeup", "Lip colours, foundation and eye makeup", "067"],
+  ["Skincare", "Cleansers, serums and moisturisers", "034"],
+  ["Fragrance", "Perfumes, body mists and travel sprays", "123"],
+  ["Body Care", "Soaps, scrubs, lotions and oils", "000"],
+  ["Beauty Tools", "Sponges and powder puffs", "060"],
+  ["Hair Care", "Hair bonding essentials", "074"],
+  ["Wellness", "Gummies and supplements", "002"],
 ];
+
+export const categorySlug = (name: string) => name.toLowerCase().replaceAll(" ", "-");
+const featured = ["071", "055", "039", "009", "033", "035", "060", "022"];
+
+// Only customer-facing fields from megyn-stock.csv are included in stock.json.
+// Prices are provisional KES amounts. Inventory and costs stay off the client.
+export const products = Array.from(new Set(stock.map(row => row.handle)), slug => {
+  const choices = stock.filter(row => row.handle === slug);
+  const first = choices[0];
+  const id = first.sku.split("-")[1];
+  const gallery = [...new Set(choices.flatMap(row => [...row.gallery, row.image]))];
+  return {
+    slug, id, choices, name: first.name, category: first.category, type: first.type,
+    price: Math.min(...choices.map(row => row.price)),
+    image: first.gallery[0], alt: first.alt,
+    gallery,
+    variants: choices.map(row => row.label),
+    isNew: first.newArrival === true, favourite: featured.includes(id),
+  };
+});
+export type Product = typeof products[number];
+export const choiceFor = (product: Product, label: string) =>
+  product.choices.find(row => row.label === label)!;
+export const cover = (id: string) => products.find(p => p.id === id)!.image;
+
 export const collections = [
-  {
-    slug: "beauty",
-    name: "Beauty",
-    image: "makeup",
-    description:
-      "A little colour. A moment for yourself. Find the beauty pieces to make your routine your own.",
-  },
-  {
-    slug: "jewellery",
-    name: "Jewellery",
-    image: "jewellery",
-    description:
-      "The finishing touches that feel like you. Explore earrings, necklaces and pieces to wear together.",
-  },
-  {
-    slug: "new-in",
-    name: "New in",
-    image: "lips",
-    description:
-      "Fresh finds for your beauty shelf and jewellery box. Meet your next little obsession.",
-  },
-  {
-    slug: "bestsellers",
-    name: "Bestsellers",
-    image: "earrings",
-    description:
-      "Explore our demonstration of the most-loved edit, from beauty staples to finishing touches.",
-  },
-  {
-    slug: "skincare",
-    name: "Skincare",
-    image: "skincare",
-    description: "Make a little room for your everyday ritual.",
-  },
-  {
-    slug: "earrings",
-    name: "Earrings",
-    image: "earrings",
-    description: "Find your finishing touch.",
-  },
-  {
-    slug: "necklaces",
-    name: "Necklaces",
-    image: "necklace",
-    description: "Layer up, dress up, make it yours.",
-  },
-  {
-    slug: "accessories",
-    name: "Accessories",
-    image: "jewellery",
-    description:
-      "Our accessories edit is coming together. Browse beauty and jewellery while we curate it.",
-  },
+  ...departments.map(([name, description, id]) => ({
+    slug: categorySlug(name), name, description, image: cover(id),
+  })),
+  { slug: "all", name: "Shop all", description: "Explore all seven departments", image: cover("076") },
+  { slug: "new-in", name: "New in", description: "Discover our latest fragrances", image: cover("118") },
+  { slug: "featured", name: "Featured", description: "Our picks for your daily routine", image: cover("055") },
 ];
 export function collectionProducts(slug: string) {
-  return products.filter((p) =>
-    slug === "new-in"
-      ? p.isNew
-      : slug === "bestsellers"
-        ? p.favourite
-        : slug === "beauty" || slug === "jewellery"
-          ? p.category.toLowerCase() === slug
-          : slug === "accessories"
-            ? false
-            : ["earrings", "necklaces", "skincare"].includes(slug)
-              ? p.type.toLowerCase() === slug
-              : true,
-  );
+  return products.filter(p => slug === "all" || categorySlug(p.category) === slug ||
+    (slug === "new-in" && p.isNew) || (slug === "featured" && p.favourite))
+    .sort((a, b) => slug === "fragrance" ? Number(b.isNew) - Number(a.isNew) : 0);
 }
-export const money = (value: number) =>
-  new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP" }).format(
-    value,
-  );
-export const img = (name: string) => `${import.meta.env.BASE_URL}images/${name}.jpg`;
+export const money = (value: number) => `KES ${value.toLocaleString("en-KE")}`;
+export function img(path: string) {
+  return import.meta.env.BASE_URL + (path.startsWith("/") ? path.slice(1) : `images/${path}.jpg`);
+}

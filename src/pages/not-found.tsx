@@ -5,7 +5,7 @@ export default function NotFound() {
       <h1>This page has slipped away.</h1>
       <p>Find a little something on the homepage instead.</p>
       <Link className="button" to="/">
-        Back to Megan Beauty
+        Back to Megyn Beauty
       </Link>
     </section>
   );

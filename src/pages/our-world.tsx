@@ -4,7 +4,7 @@ import { founderStory as story } from "../data/founder-story";
 import styles from "./our-world.module.css";
 
 export const ourWorldMetadata = {
-  title: "Our World | The story behind Megan Beauty",
+  title: "Our World | The story behind Megyn Beauty",
   description:
     "An illustrative founder story about a teenage love of beauty and jewellery, and the ambition to make personal style accessible to everyone.",
 };
@@ -106,7 +106,7 @@ export default function OurWorldPage() {
           <p className={styles.signoff}>
             With love,
             <br />
-            The Megan Beauty founder
+            The Megyn Beauty founder
           </p>
         </div>
       </section>
@@ -122,11 +122,11 @@ export default function OurWorldPage() {
           </p>
         </div>
         <div className={styles.shoppingLinks}>
-          <Link className="button" to="/collections/beauty">
-            Explore beauty <ArrowUpRight size={20} />
+          <Link className="button" to="/collections/makeup">
+            Explore makeup <ArrowUpRight size={20} />
           </Link>
-          <Link className="button outline" to="/collections/jewellery">
-            Explore jewellery <ArrowUpRight size={20} />
+          <Link className="button outline" to="/collections/fragrance">
+            Explore fragrance <ArrowUpRight size={20} />
           </Link>
         </div>
       </section>

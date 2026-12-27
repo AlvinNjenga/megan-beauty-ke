@@ -13,7 +13,7 @@ export const founderStory = {
   note: [
     "I wanted to build the kind of shop my friends and I would love to discover. The place you send to the group chat because you’ve found a lip colour or a piece of jewellery that feels so you.",
     "For me, beauty has always been about trying things, having fun and expressing yourself. I wanted to share my style in a way that felt affordable and open to everyone.",
-    "That’s the idea behind Megan Beauty. Whether you know your look or you’re still figuring it out, I hope you find something here that makes getting ready feel a little more like you.",
+    "That’s the idea behind Megyn Beauty. Whether you know your look or you’re still figuring it out, I hope you find something here that makes getting ready feel a little more like you.",
   ],
   images: {
     portrait: {

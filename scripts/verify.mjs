@@ -13,6 +13,7 @@ const types = {
   ".css": "text/css",
   ".png": "image/png",
   ".jpg": "image/jpeg",
+  ".webp": "image/webp",
   ".ttf": "font/ttf",
 };
 
@@ -46,9 +47,9 @@ await new Promise((listen) => server.listen(0, "127.0.0.1", listen));
 const origin = `http://127.0.0.1:${server.address().port}${base}`;
 const snapshots = {
   home: "",
-  beauty: "collections/beauty",
-  accessories: "collections/accessories",
-  product: "products/pink-lip-gloss",
+  makeup: "collections/makeup",
+  tools: "collections/beauty-tools",
+  product: "products/3q-beauty-glitter-shiny-lip-gloss",
   story: "our-world",
 };
 
@@ -67,7 +68,7 @@ try {
 
   for (const section of ["products", "collections"]) {
     const slugs = await readdir(`dist/${section}`);
-    assert.equal(slugs.length, 8);
+    assert.equal(slugs.length, section === "products" ? 84 : 10);
     for (const slug of slugs) {
       const response = await page.request.get(origin + `${section}/${slug}`);
       assert.equal(response.status(), 200);
@@ -104,48 +105,71 @@ try {
   await button("Open navigation").click();
   await expect(dialog.getByRole("heading")).toBeFocused();
   await capture("mobile-menu.png", page);
-  await dialog.getByRole("link", { name: "Beauty", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Beauty", exact: true })).toBeVisible();
+  await dialog.getByRole("link", { name: "Makeup", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Makeup", exact: true })).toBeVisible();
   await expect(dialog).toBeHidden();
 
   await page.setViewportSize({ width: 1440, height: 900 });
   await button("Filters").click();
-  await page.getByLabel("Product type").selectOption("Makeup");
-  await expect(page.locator(".product-card")).toHaveCount(3);
-  await page.getByRole("combobox", { name: "Price", exact: true }).selectOption("under20");
-  await expect(page.locator(".product-card")).toHaveCount(2);
+  await page.getByLabel("Product type").selectOption("Lip gloss");
+  await expect(page.locator(".product-card")).toHaveCount(6);
+  await page.getByRole("combobox", { name: "Price", exact: true }).selectOption("under500");
+  await expect(page.locator(".product-card")).toHaveCount(4);
   await page.getByLabel("Sort products").selectOption("high");
-  await expect(page.locator(".product-title").first()).toContainText("£12.00");
+  await expect(page.locator(".product-title").first()).toContainText("KES 450");
   await page.getByRole("button", { name: /^Filters/ }).click();
-  await page.getByRole("button", { name: /Remove.*Makeup/i }).click();
-  await expect(page.locator(".product-card")).toHaveCount(3);
+  await page.getByRole("button", { name: /Remove.*Lip gloss/i }).click();
+  await expect(page.locator(".product-card")).toHaveCount(8);
 
-  const lipGloss = page.locator(".product-card").filter({ has: page.getByRole("link", { name: "Pink lip gloss", exact: true }) });
+  const lipGloss = page.locator(".product-card").filter({ has: page.getByRole("link", { name: "3Q Beauty Glitter Shiny Lip Gloss", exact: true }) });
   await lipGloss.getByRole("button", { name: "Choose options" }).click();
   await expect(lipGloss.getByRole("button", { name: "Add to demo bag" })).toBeDisabled();
-  await lipGloss.getByRole("button", { name: "Rose", exact: true }).click();
+  await lipGloss.getByRole("button", { name: "Tray position 2", exact: true }).click();
   await lipGloss.getByRole("button", { name: "Add to demo bag" }).click();
-  await expect(dialog.getByText("Rose · £12.00")).toBeVisible();
+  await expect(dialog.getByText("Tray position 2 · KES 450")).toBeVisible();
   await capture("bag-drawer.png", dialog);
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
-  await lipGloss.getByRole("button", { name: "Save Pink lip gloss" }).click();
-  await lipGloss.getByRole("link", { name: "Pink lip gloss", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Pink lip gloss" })).toBeVisible();
-  await button("View product image 2").click();
-  await button("Rose").click();
+  await lipGloss.getByRole("button", { name: "Save 3Q Beauty Glitter Shiny Lip Gloss" }).click();
+  await lipGloss.getByText("3Q Beauty Glitter Shiny Lip Gloss", { exact: true }).click();
+  await expect(page.getByRole("heading", { name: "3Q Beauty Glitter Shiny Lip Gloss" })).toBeVisible();
+  await expect(page.locator(".gallery-thumbs")).toHaveCount(0);
+  const singlePhoto = await page.locator(".gallery-main img").getAttribute("src");
+  assert.match(singlePhoto, /37-glitter-shiny-lip-gloss\.webp$/);
+  await button("Tray position 2").click();
+  await expect(page.locator(".gallery-main img")).toHaveAttribute("src", singlePhoto);
   await button("Increase quantity").click();
   await page.getByRole("button", { name: /Add to demo bag/ }).click();
-  await expect(dialog.getByText("£36.00", { exact: true }).first()).toBeVisible();
-  await button("Increase Pink lip gloss quantity").click();
-  await expect(dialog.getByText("£48.00", { exact: true }).first()).toBeVisible();
-  await button("Preview checkout").click();
-  await expect(dialog.getByText(/No order has been placed/)).toBeVisible();
+  await expect(dialog.getByText("KES 1,350", { exact: true }).first()).toBeVisible();
+  await button("Increase 3Q Beauty Glitter Shiny Lip Gloss quantity").click();
+  await expect(dialog.getByText("KES 1,800", { exact: true }).first()).toBeVisible();
+  await button("Checkout").click();
+  await dialog.getByLabel("Full name").fill("Test Customer");
+  await dialog.getByLabel("Phone number").fill("0712345678");
+  await dialog.getByLabel("Email for order confirmation").fill("test@example.org");
+  await dialog.getByLabel("Delivery area or landmark").fill("Kilimani");
+  await dialog.getByLabel(/Contact me on WhatsApp/).check();
+  let key;
+  await page.route("**/api/orders", route => {
+    const request = route.request();
+    assert.equal(request.postDataJSON().whatsapp, true);
+    const current = request.headers()["idempotency-key"];
+    if (!key) {
+      key = current;
+      return route.fulfill({status:200,json:{error:"unconfirmed"}});
+    }
+    assert.equal(current,key);
+    return route.fulfill({json:{reference:"MG-TEST"}});
+  });
+  await button("Place order").click();
+  await expect(dialog.getByRole("alert")).toBeVisible();
+  await button("Place order").click();
+  await expect(dialog.getByText(/Order received · MG-TEST/)).toBeVisible();
   await button("Keep exploring").click();
   await button("Saved edit, 1 items").click();
-  await expect(dialog.getByRole("link", { name: "Pink lip gloss", exact: true })).toBeVisible();
+  await expect(dialog.getByText("3Q Beauty Glitter Shiny Lip Gloss", { exact: true })).toBeVisible();
   await capture("saved-drawer.png", dialog);
-  await dialog.getByRole("button", { name: "Unsave Pink lip gloss" }).click();
+  await dialog.getByRole("button", { name: "Unsave 3Q Beauty Glitter Shiny Lip Gloss" }).click();
   await expect(dialog.getByText("Make room for your favourites.")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(button("Saved edit, 0 items")).toBeFocused();
@@ -153,25 +177,25 @@ try {
   await button("Find your next favourite").click();
   const search = page.getByRole("textbox", { name: "Search products" });
   await expect(search).toBeFocused();
-  await search.fill("necklace");
+  await search.fill("Vitamin E Serum");
   await capture("search-drawer.png", dialog);
-  await dialog.getByRole("link", { name: /Pendant necklace/ }).click();
-  await expect(page.getByRole("heading", { name: "Pendant necklace" })).toBeVisible();
-  await expect(button("Shopping bag, 4 items")).toBeVisible();
+  await dialog.getByRole("link", { name: /Kiss Beauty Vitamin E Serum/ }).click();
+  await expect(page.getByRole("heading", { name: "Kiss Beauty Vitamin E Serum" })).toBeVisible();
+  await expect(button("Shopping bag, 0 items")).toBeVisible();
   await page.reload();
   await expect(button("Shopping bag, 0 items")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Pendant necklace" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Kiss Beauty Vitamin E Serum" })).toBeVisible();
 
-  await button("Jewellery").click();
-  await page.locator("#mega-menu").getByRole("link", { name: "Earrings", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Earrings", exact: true })).toBeVisible();
+  await button("Shop").click();
+  await page.locator("#mega-menu").getByRole("link", { name: "Body Care", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Body Care", exact: true })).toBeVisible();
   await expect(page.locator("#mega-menu")).toBeHidden();
   await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Our world" }).click();
   await expect(page).toHaveTitle(/Our World/);
   await page.getByRole("link", { name: "Read her story" }).click();
   await expect(page).toHaveURL(/#founder-story$/);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "The Megan edit" }).click();
+  await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "The Megyn edit" }).click();
   await expect(page).toHaveURL(/#the-edit$/);
   await expect(page.locator("#the-edit")).toBeInViewport();
   assert.equal(await page.locator(".product-rail").first().evaluate((rail) => getComputedStyle(rail).scrollBehavior), "auto");
@@ -182,7 +206,7 @@ try {
   const missing = await page.goto(origin + "products/missing");
   assert.equal(missing.status(), 404);
   await expect(page.getByRole("heading", { name: "This page has slipped away." })).toBeVisible();
-  await page.getByRole("link", { name: "Back to Megan Beauty" }).click();
+  await page.getByRole("link", { name: "Back to Megyn Beauty" }).click();
   await expect(page).toHaveTitle(/A little beauty/);
   assert.deepEqual(errors, []);
   console.log("Production routes, interactions, and responsive checks passed.");

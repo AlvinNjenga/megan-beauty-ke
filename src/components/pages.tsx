@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-react";
 import {
-  products,
+  products, choiceFor, categorySlug,
   collections,
   collectionProducts,
   img,
@@ -19,6 +19,7 @@ import {
   type Product,
 } from "../data/catalogue";
 import { ProductCard, ProductRail, useStore } from "./store";
+import { CollectionArt } from "./collection-art";
 
 export function Home() {
   return (
@@ -38,39 +39,39 @@ export function Home() {
             And everything that comes after.
           </p>
           <div className="hero-buttons">
-            <Link className="button" to="/collections/beauty">
-              Shop beauty <ArrowUpRight size={20} />
+            <Link className="button" to="/collections/makeup">
+              Shop makeup <ArrowUpRight size={20} />
             </Link>
-            <Link className="button outline" to="/collections/jewellery">
-              Shop jewellery <ArrowUpRight size={20} />
+            <Link className="button outline" to="/collections/fragrance">
+              Shop fragrance <ArrowUpRight size={20} />
             </Link>
           </div>
           <span className="hero-footnote">
-            Your beauty shelf meets your jewellery box.
+            From first cleanse to final spritz.
           </span>
         </div>
         <div className="hero-visual">
           <img
             className="hero-portrait"
             src={img("beauty")}
-            alt="Editorial portrait inspiration for the Megan Beauty campaign"
+            alt="Editorial portrait inspiration for the Megyn Beauty campaign"
             fetchPriority="high"
           />
-          <Link className="hero-inset" to="/collections/jewellery">
+          <Link className="hero-inset" to="/collections/fragrance">
             <img
-              src={img("earrings")}
-              alt="Earring detail, temporary jewellery photography"
+              src={img(collections[2].image)}
+              alt="Fragrance selection"
             />
             <span>
-              Finish with a little sparkle <ArrowUpRight size={18} />
+              Find your scent <ArrowUpRight size={18} />
             </span>
           </Link>
         </div>
       </section>
       <div className="discovery-strip">
-        <Link to="/collections/beauty">Beauty for your mood</Link>
+        <Link to="/collections/makeup">Makeup for your mood</Link>
         <Sparkles size={20} />
-        <Link to="/collections/jewellery">Jewellery for your everyday</Link>
+        <Link to="/collections/fragrance">Everyday fragrances</Link>
         <Sparkles size={20} />
         <span>Little things. Big feelings.</span>
       </div>
@@ -82,32 +83,7 @@ export function Home() {
           </Link>
         </div>
         <div className="category-grid">
-          {[
-            {
-              name: "Beauty",
-              slug: "beauty",
-              image: "makeup",
-              detail: "Your getting-ready favourites",
-            },
-            {
-              name: "Jewellery",
-              slug: "jewellery",
-              image: "jewellery",
-              detail: "The finishing touch",
-            },
-            {
-              name: "Skincare",
-              slug: "skincare",
-              image: "skincare",
-              detail: "A moment for yourself",
-            },
-            {
-              name: "Earrings",
-              slug: "earrings",
-              image: "earrings",
-              detail: "Find your new signature",
-            },
-          ].map((c) => (
+          {collections.slice(0, 8).map((c) => (
             <Link
               className="category-tile"
               key={c.slug}
@@ -116,7 +92,7 @@ export function Home() {
               <div>
                 <img
                   src={img(c.image)}
-                  alt={`${c.name} photography inspiration`}
+                  alt={`${c.name} products`}
                   loading="lazy"
                 />
               </div>
@@ -124,14 +100,14 @@ export function Home() {
                 {c.name}
                 <ArrowUpRight size={24} />
               </h3>
-              <p>{c.detail}</p>
+              <p>{c.description}</p>
             </Link>
           ))}
         </div>
       </section>
       <ProductRail
         title="New in. On your radar."
-        description="Fresh finds for your beauty shelf and jewellery box."
+        description="Fresh finds for your beauty shelf."
         items={products.filter((p) => p.isNew)}
         href="/collections/new-in"
       />
@@ -143,41 +119,41 @@ export function Home() {
             Make it yours.
           </h2>
           <p>
-            A pop of lip colour. A pendant catching the light. Pick your options
+            A pop of lip colour. A favourite body mist. Pick your options
             and put your own finishing touches together.
           </p>
-          <Link className="text-link" to="/collections/bestsellers">
-            Explore the bestsellers <ArrowUpRight size={20} />
+          <Link className="text-link" to="/collections/featured">
+            Explore the featured <ArrowUpRight size={20} />
           </Link>
           <p className="sample-caption">
-            The Megan edit. Sample pairing and reference photography.
+            Karite gloss and Dear Body mist.
           </p>
         </div>
         <div className="pairing-products">
-          <ProductCard product={products[0]} />
-          <ProductCard product={products[3]} />
+          <ProductCard product={products.find(p => p.id === "071")!} />
+          <ProductCard product={products.find(p => p.id === "055")!} />
         </div>
       </section>
       <ProductRail
-        title="Bestsellers"
+        title="Featured picks"
         description="An edit of everyday extras worth a second look."
         items={products
           .filter((p) => p.favourite)
           .slice()
           .reverse()}
-        href="/collections/bestsellers"
+        href="/collections/featured"
       />
       <section className="story-note section" id="our-story">
         <h2>
           A beauty shelf.
-          <br />A jewellery box.
+          <br />A signature scent.
           <br />
           One little world.
         </h2>
         <div>
           <p>
-            Welcome to Megan Beauty. We bring beauty and jewellery into the same
-            edit, so finding pieces to wear together feels easy.
+            Welcome to Megyn Beauty. We bring makeup and fragrance into the same
+            edit, so finding products to pair feels easy.
           </p>
           <p>
             Explore a colour, try a pairing, or save a favourite for later in
@@ -204,7 +180,7 @@ export function Collection({ slug }: { slug: string }) {
     .filter(
       (p) =>
         (type === "All" || p.type === type) &&
-        (price === "all" || p.price <= 20),
+        (price === "all" || p.price <= 500),
     )
     .sort((a, b) =>
       sort === "low"
@@ -222,19 +198,15 @@ export function Collection({ slug }: { slug: string }) {
         <ChevronRight size={12} />
         <span>{collection.name}</span>
       </div>
-      <section className="collection-intro">
+      <section className="collection-intro" data-collection={slug}>
         <div>
           <h1>{collection.name}</h1>
           <p>{collection.description}</p>
         </div>
-        <img
-          src={img(collection.image)}
-          alt={`${collection.name} collection reference photography`}
-        />
+        <CollectionArt slug={slug} />
       </section>
       <nav className="collection-tabs" aria-label="Browse collections">
-        {["beauty", "jewellery", "accessories", "new-in", "bestsellers"]
-          .map((key) => collections.find((c) => c.slug === key)!)
+        {collections
           .map((c) => (
             <Link
               aria-current={slug === c.slug ? "page" : undefined}
@@ -259,7 +231,7 @@ export function Collection({ slug }: { slug: string }) {
               </span>
             )}
           </button>
-          <span role="status">{items.length} sample products</span>
+          <span role="status">{items.length} products</span>
           <label>
             Sort by{" "}
             <select
@@ -289,7 +261,7 @@ export function Collection({ slug }: { slug: string }) {
               Price
               <select value={price} onChange={(e) => setPrice(e.target.value)}>
                 <option value="all">All prices</option>
-                <option value="under20">£20 and under</option>
+                <option value="under500">KES 500 and under</option>
               </select>
             </label>
             <button
@@ -317,9 +289,9 @@ export function Collection({ slug }: { slug: string }) {
             {price !== "all" && (
               <button
                 onClick={() => setPrice("all")}
-                aria-label="Remove £20 and under filter"
+                aria-label="Remove KES 500 and under filter"
               >
-                £20 and under
+                KES 500 and under
                 <X size={16} />
               </button>
             )}
@@ -349,7 +321,7 @@ export function Collection({ slug }: { slug: string }) {
             <p>
               {source.length
                 ? "Try clearing your filters to see the full collection."
-                : "The accessories catalogue has not been supplied yet. Explore our beauty and jewellery edits in the meantime."}
+                : "Explore our other collections."}
             </p>
             {source.length ? (
               <button
@@ -369,8 +341,7 @@ export function Collection({ slug }: { slug: string }) {
           </div>
         )}
         <p className="sample-caption">
-          Demonstration catalogue. Names, prices and options are illustrative;
-          photographs are temporary references.
+          Prices are provisional and shown in Kenyan shillings.
         </p>
       </section>
     </div>
@@ -379,15 +350,16 @@ export function Collection({ slug }: { slug: string }) {
 
 export function ProductDetail({ product }: { product: Product }) {
   const [variant, setVariant] = useState(product.variants[0]);
+  const choice = choiceFor(product, variant);
   const [quantity, setQuantity] = useState(1);
-  const [active, setActive] = useState(product.image);
+  const [active, setActive] = useState(choice.image);
   const { add, saved, toggleSaved } = useStore();
   return (
     <>
       <div className="breadcrumbs">
         <Link to="/">Home</Link>
         <ChevronRight size={12} />
-        <Link to={`/collections/${product.category.toLowerCase()}`}>
+        <Link to={`/collections/${categorySlug(product.category)}`}>
           {product.category}
         </Link>
         <ChevronRight size={12} />
@@ -398,12 +370,11 @@ export function ProductDetail({ product }: { product: Product }) {
           <div className="gallery-main">
             <img
               src={img(active)}
-              alt={`${product.name}, ${active === product.image ? "main" : "alternate"} reference view`}
+              alt={product.choices.find(row => row.image === active)?.alt ?? product.name}
             />
-            <span className="badge">Reference photography</span>
           </div>
-          <div className="gallery-thumbs">
-            {[product.image, product.alternate].map((im, i) => (
+          {product.gallery.length > 1 && <div className="gallery-thumbs">
+            {product.gallery.map((im, i) => (
               <button
                 key={im}
                 aria-label={`View product image ${i + 1}`}
@@ -413,29 +384,26 @@ export function ProductDetail({ product }: { product: Product }) {
                 <img src={img(im)} alt="" />
               </button>
             ))}
-          </div>
+          </div>}
         </div>
         <div className="product-info">
           <h1>{product.name}</h1>
-          <p className="detail-price">{money(product.price)}</p>
+          <p className="detail-price">{money(choice.price)}</p>
           <p className="product-description">
-            A little something for your{" "}
-            {product.category === "Beauty" ? "beauty shelf" : "jewellery box"}.
-            Explore how this piece could fit into your everyday edit.
+            {choice.description}
           </p>
           <p className="demo-note">
-            Sample product, price and options. Reference image may show a
-            different item. Actual product details will be added with the
-            confirmed catalogue.
+            Provisional price in KES. {variant.startsWith("Tray position") && "Shade codes pending. "}
+            {product.gallery.length === 1 && product.variants.length > 1 && "The photo shows one example. Your selected variant may look different."}
           </p>
           <fieldset className="variants">
             <legend>
-              Choose your option: <b>{variant}</b>
+              {choice.option || "Format"}: <b>{variant}</b>
             </legend>
             {product.variants.map((v) => (
               <button
                 key={v}
-                onClick={() => setVariant(v)}
+                onClick={() => { setVariant(v); setActive(choiceFor(product, v).image); }}
                 className={variant === v ? "selected" : ""}
                 aria-pressed={variant === v}
               >
@@ -464,7 +432,7 @@ export function ProductDetail({ product }: { product: Product }) {
               className="button"
               onClick={() => add(product, variant, quantity)}
             >
-              Add to demo bag <span>{money(product.price * quantity)}</span>
+              Add to demo bag <span>{money(choice.price * quantity)}</span>
             </button>
             <button
               className={`icon-button detail-save ${saved.includes(product.slug) ? "is-saved" : ""}`}
@@ -482,9 +450,7 @@ export function ProductDetail({ product }: { product: Product }) {
             <details open>
               <summary>A closer look</summary>
               <p>
-                This layout previews the space for confirmed product
-                descriptions, ingredients or jewellery materials, dimensions and
-                care guidance. No product claims have been assumed.
+                {product.category} · {product.type} · {choice.sku}
               </p>
             </details>
             <details>
@@ -494,24 +460,16 @@ export function ProductDetail({ product }: { product: Product }) {
                 be added before launch.
               </p>
             </details>
-            <details>
-              <summary>How to make it yours</summary>
-              <p>
-                Pair with another piece from the Megan edit and explore a look
-                that feels like you. Product-specific care and usage
-                instructions are pending.
-              </p>
-            </details>
           </div>
         </div>
       </section>
       <ProductRail
         title="A lovely little pairing"
-        description="Beauty shelf, meet jewellery box."
+        description="Explore more across the store."
         items={products
           .filter((p) => p.category !== product.category)
           .slice(0, 4)}
-        href={`/collections/${product.category === "Beauty" ? "jewellery" : "beauty"}`}
+        href="/collections/all"
       />
     </>
   );

@@ -8,7 +8,7 @@ import OurWorld, { ourWorldMetadata } from "./pages/our-world";
 
 export const pages = {
   "/": {
-    title: "Megan Beauty | A little beauty. A little sparkle.",
+    title: "Megyn Beauty | A little beauty. A little sparkle.",
     content: <Home />,
   },
   "/our-world": { ...ourWorldMetadata, content: <OurWorld /> },
@@ -16,7 +16,7 @@ export const pages = {
     collections.map((collection) => [
       `/collections/${collection.slug}`,
       {
-        title: `${collection.name} | Megan Beauty`,
+        title: `${collection.name} | Megyn Beauty`,
         description: collection.description,
         content: <Collection key={collection.slug} slug={collection.slug} />,
       },
@@ -26,7 +26,7 @@ export const pages = {
     products.map((product) => [
       `/products/${product.slug}`,
       {
-        title: `${product.name} | Megan Beauty`,
+        title: `${product.name} | Megyn Beauty`,
         content: <ProductDetail key={product.slug} product={product} />,
       },
     ]),
@@ -40,7 +40,7 @@ interface Page {
 }
 
 const notFound: Page = {
-  title: "Page not found | Megan Beauty",
+  title: "Page not found | Megyn Beauty",
   content: <NotFound />,
 };
 
@@ -51,7 +51,7 @@ export function getPage(path: string): Page {
 }
 
 export const defaultDescription =
-  "Explore the Megan Beauty design prototype. Beauty, jewellery and the little things that make a look yours.";
+  "Explore the Megyn Beauty design prototype. Makeup, fragrance and the little things that make a look yours.";
 
 export function App() {
   const { pathname, hash, key } = useLocation();

@@ -23,7 +23,7 @@ import {
   products,
   collections,
   img,
-  money,
+  money, choiceFor,
   type Product,
 } from "../data/catalogue";
 
@@ -103,7 +103,7 @@ export function Logo() {
     <span className="logo-crop">
       <img
         src={`${import.meta.env.BASE_URL}images/mb-logo-transparent.png`}
-        alt="Megan Beauty"
+        alt="Megyn Beauty"
         width="1254"
         height="1254"
       />
@@ -131,12 +131,6 @@ export function StoreShell({ children }: { children: React.ReactNode }) {
       <a href="#main-content" className="skip-link">
         Skip to content
       </a>
-      <div className="announcement">
-        <span>A little beauty. A little sparkle. A lot of you.</span>
-        <Link to="/collections/new-in">
-          Discover the new-in edit <ArrowUpRight size={13} />
-        </Link>
-      </div>
       <header className="header">
         <div className="header-main">
           <button
@@ -150,7 +144,7 @@ export function StoreShell({ children }: { children: React.ReactNode }) {
             <Search size={19} />
             <span>Find your next favourite</span>
           </button>
-          <Link className="brand" to="/" aria-label="Megan Beauty home">
+          <Link className="brand" to="/" aria-label="Megyn Beauty home">
             <Logo />
           </Link>
           <div className="header-actions">
@@ -185,7 +179,7 @@ export function StoreShell({ children }: { children: React.ReactNode }) {
         </div>
         <nav className="desktop-nav" aria-label="Main navigation">
           <Link to="/collections/new-in">New in</Link>
-          {["Beauty", "Jewellery"].map((name) => (
+          {["Shop"].map((name) => (
             <button
               key={name}
               aria-expanded={mega === name}
@@ -196,9 +190,10 @@ export function StoreShell({ children }: { children: React.ReactNode }) {
               <ChevronDown size={13} />
             </button>
           ))}
-          <Link to="/collections/bestsellers">Bestsellers</Link>
-          <Link to="/collections/accessories">Accessories</Link>
-          <Link to="/#the-edit">The Megan edit</Link>
+          <Link to="/collections/makeup">Makeup</Link>
+          <Link to="/collections/skincare">Skincare</Link>
+          <Link to="/collections/fragrance">Fragrance</Link>
+          <Link to="/#the-edit">The Megyn edit</Link>
           <Link to="/our-world">Our world</Link>
         </nav>
         {mega && (
@@ -207,16 +202,13 @@ export function StoreShell({ children }: { children: React.ReactNode }) {
               <h2>{mega}, your way.</h2>
               <Link
                 className="text-link"
-                to={`/collections/${mega.toLowerCase()}`}
+                to="/collections/all"
               >
-                Explore all {mega.toLowerCase()} <ArrowUpRight size={16} />
+                Shop all products <ArrowUpRight size={16} />
               </Link>
             </div>
             <div className="mega-links">
-              {(mega === "Beauty"
-                ? ["Beauty", "Skincare", "New in"]
-                : ["Jewellery", "Earrings", "Necklaces"]
-              ).map((n) => (
+              {collections.slice(0, 7).map(({ name: n }) => (
                 <Link
                   key={n}
                   to={`/collections/${n.toLowerCase().replace(" ", "-")}`}
@@ -227,8 +219,8 @@ export function StoreShell({ children }: { children: React.ReactNode }) {
             </div>
             <Link className="mega-feature" to="/collections/new-in">
               <img
-                src={img(mega === "Beauty" ? "lips" : "earrings")}
-                alt="Temporary collection inspiration"
+                src={img(collections[0].image)}
+                alt="Makeup selection"
               />
               <span>
                 Meet your next favourite <ArrowUpRight size={16} />
@@ -263,12 +255,12 @@ export function ProductCard({ product }: { product: Product }) {
     trigger.current?.focus();
   }
   return (
-    <article className="product-card">
+    <article className="product-card" data-category={product.category}>
       <div className="product-photo">
         <Link to={`/products/${product.slug}`}>
           <img
             src={img(product.image)}
-            alt={`${product.name}, temporary reference photography`}
+            alt={product.alt}
             loading="lazy"
             width="600"
             height="750"
@@ -283,34 +275,38 @@ export function ProductCard({ product }: { product: Product }) {
         >
           <Heart size={18} />
         </button>
-        <button
-          ref={trigger}
-          className="quick-add"
-          aria-expanded={hasOptions ? choosing : undefined}
-          aria-controls={choosing ? optionsId : undefined}
-          onClick={() => {
-            if (hasOptions) {
-              setChoosing(!choosing);
-              setOption(null);
-            } else add(product, product.variants[0]);
-          }}
-        >
-          {hasOptions
-            ? choosing
-              ? "Close options"
-              : "Choose options"
-            : "Quick add"}{" "}
-          {choosing ? <Minus size={16} /> : <Plus size={16} />}
-        </button>
       </div>
       <div className="product-meta">
-        <span>{product.type}</span>
-        <span>{product.variants.length} options</span>
+        <span className="category-label">{product.type}</span>
+        {hasOptions ? (
+          <span>{product.variants.length} options</span>
+        ) : product.variants[0] !== "Single" && (
+          <span>{product.variants[0]}</span>
+        )}
       </div>
       <div className="product-title">
         <Link to={`/products/${product.slug}`}>{product.name}</Link>
-        <span>{money(product.price)}</span>
+        <span>{product.choices.some(row => row.price !== product.price) && "From "}{money(product.price)}</span>
       </div>
+      <button
+        ref={trigger}
+        className="quick-add"
+        aria-expanded={hasOptions ? choosing : undefined}
+        aria-controls={choosing ? optionsId : undefined}
+        onClick={() => {
+          if (hasOptions) {
+            setChoosing(!choosing);
+            setOption(null);
+          } else add(product, product.variants[0]);
+        }}
+      >
+        {hasOptions
+          ? choosing
+            ? "Close options"
+            : "Choose options"
+          : "Quick add"}{" "}
+        {choosing ? <Minus size={16} /> : <Plus size={16} />}
+      </button>
       {choosing && (
         <fieldset
           className="card-options"
@@ -400,7 +396,7 @@ export function ProductRail({
         ))}
       </div>
       <p className="sample-caption">
-        Sample catalogue and prices. Reference photography.
+        Prices are provisional.
       </p>
     </section>
   );
@@ -449,7 +445,7 @@ function Footer() {
         <div className="footer-brand">
           <Logo />
           <p>
-            Beauty, jewellery and the little things
+            Makeup, fragrance and the little things
             <br />
             that make a look yours.
           </p>
@@ -465,7 +461,7 @@ function Footer() {
         </div>
         <div>
           <h3>Find your favourites</h3>
-          {collections.slice(0, 4).map((c) => (
+          {collections.map((c) => (
             <Link key={c.slug} to={`/collections/${c.slug}`}>
               {c.name}
             </Link>
@@ -473,6 +469,7 @@ function Footer() {
         </div>
         <div>
           <h3>Here to help</h3>
+          <ContactDetails />
           {["Contact us", "Delivery & returns", "FAQs", "Your account"].map(
             (s) => (
               <button
@@ -487,7 +484,7 @@ function Footer() {
         <div>
           <h3>A little about us</h3>
           <Link to="/our-world">Our world</Link>
-          <Link to="/#the-edit">The Megan edit</Link>
+          <Link to="/#the-edit">The Megyn edit</Link>
           {["Privacy policy", "Terms & conditions"].map((s) => (
             <button key={s} onClick={() => setPanel(s)}>
               {s}
@@ -496,15 +493,24 @@ function Footer() {
         </div>
         <div className="footer-bottom">
           <span>
-            © {new Date().getFullYear()} Megan Beauty. Design prototype.
+            © {new Date().getFullYear()} Megyn Beauty. Design prototype.
           </span>
-          <span>United Kingdom · GBP £</span>
-          <span>All products and prices are demonstration content.</span>
+          <span>Kenya · KES</span>
+          <span>Prices are provisional.</span>
         </div>
       </footer>
     </>
   );
 }
+function ContactDetails() {
+  return (
+    <>
+      <a href="tel:0180109922">Call us: 0180109922</a>
+      <div>M-PESA Till: 9390247</div>
+    </>
+  );
+}
+
 function Panels() {
   const { panel, setPanel, basket, update, saved } = useStore();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -534,10 +540,11 @@ function Panels() {
         ?.focus({ preventScroll: true });
     }
   }, [panel, saved.length]);
+  const searchKey = (value: string) =>
+    value.normalize("NFD").replace(/[\p{M}'’]/gu, "").toLowerCase().trim();
+  const term = searchKey(query);
   const matches = products.filter((p) =>
-    `${p.name} ${p.category} ${p.type}`
-      .toLowerCase()
-      .includes(query.toLowerCase()),
+    searchKey(`${p.name} ${p.category} ${p.type} ${p.variants.join(" ")}`).includes(term),
   );
   return (
     <dialog
@@ -555,11 +562,11 @@ function Panels() {
             {panel === "bag"
               ? "Your bag"
               : panel === "menu"
-                ? "Explore Megan"
+                ? "Explore Megyn"
                 : panel === "search"
                   ? "Find a little something"
                   : panel === "account"
-                    ? "Your Megan account"
+                    ? "Your Megyn account"
                     : panel === "saved"
                       ? "Your saved edit"
                       : panel}
@@ -601,14 +608,14 @@ function Panels() {
               <Search size={22} />
               <input
                 aria-label="Search products"
-                placeholder="Try earrings, gloss, skincare…"
+                placeholder="Try perfume, gloss, skincare…"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
               />
             </label>
             <p>
               {query
-                ? `${matches.length} matching sample products`
+                ? `${matches.length} matching products`
                 : "A few things you might love"}
             </p>
             <div className="search-results">
@@ -629,7 +636,7 @@ function Panels() {
             </div>
             {matches.length === 0 && (
               <p>
-                Try “beauty” or “jewellery”, or explore our{" "}
+                Try “makeup” or “fragrance”, or explore our{" "}
                 <Link to="/collections/new-in" onClick={() => setPanel(null)}>
                   new-in edit
                 </Link>
@@ -691,6 +698,7 @@ function Panels() {
                 <div className="bag-lines">
                   {basket.map((line) => {
                     const p = products.find((p) => p.slug === line.slug)!;
+                    const selected = choiceFor(p, line.variant);
                     return (
                       <div
                         className="bag-line"
@@ -700,7 +708,7 @@ function Panels() {
                           to={`/products/${p.slug}`}
                           onClick={() => setPanel(null)}
                         >
-                          <img src={img(p.image)} alt={p.name} />
+                          <img src={img(selected.image)} alt={p.name} />
                         </Link>
                         <div>
                           <Link
@@ -710,7 +718,7 @@ function Panels() {
                             {p.name}
                           </Link>
                           <p>
-                            {line.variant} · {money(p.price)}
+                            {line.variant} · {money(selected.price)}
                           </p>
                           <div className="quantity">
                             <button
@@ -730,7 +738,7 @@ function Panels() {
                             </button>
                           </div>
                         </div>
-                        <b>{money(p.price * line.quantity)}</b>
+                        <b>{money(selected.price * line.quantity)}</b>
                       </div>
                     );
                   })}
@@ -742,7 +750,7 @@ function Panels() {
                       basket.reduce(
                         (sum, l) =>
                           sum +
-                          products.find((p) => p.slug === l.slug)!.price *
+                          choiceFor(products.find((p) => p.slug === l.slug)!, l.variant).price *
                             l.quantity,
                         0,
                       ),
@@ -750,31 +758,34 @@ function Panels() {
                   </b>
                 </div>
                 <p>
-                  Delivery and returns information will be added before launch.
+                  Delivery fee to be confirmed. Pay on delivery.
                 </p>
                 <button
                   className="button full"
-                  onClick={() => setPanel("Checkout preview")}
+                  onClick={() => setPanel("Checkout")}
                 >
-                  Preview checkout
+                  Checkout
                 </button>
               </>
             )}
           </>
+        ) : panel === "Checkout" ? (
+          <Checkout />
+        ) : panel === "Contact us" ? (
+          <div className="info-panel">
+            <h3>Call us about your order or delivery</h3>
+            <ContactDetails />
+          </div>
         ) : (
           <div className="info-panel">
             <h3>
               {panel === "account"
                 ? "Your favourites, all together."
-                : panel === "Checkout preview"
-                  ? "Your look is coming together."
                   : "We’re putting the details together."}
             </h3>
             <p>
               {panel === "account"
                 ? "Account sign-in will be available in the commerce phase. Your saved edit is ready to use during this visit."
-                : panel === "Checkout preview"
-                  ? "This is the end of the shopping demonstration. Checkout, delivery selection and payment will be designed after the visual direction is approved. No order has been placed."
                   : panel === "social"
                     ? "Campaign and community images currently show photography inspiration. Official social links will be added when supplied."
                     : "This information is awaiting confirmed business details. No delivery promises, returns policies, contact information or legal terms have been assumed."}
@@ -791,5 +802,83 @@ function Panels() {
         )}
       </div>
     </dialog>
+  );
+}
+
+function Checkout() {
+  const { basket, update, setPanel } = useStore();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [reference, setReference] = useState("");
+  const lines = basket.map(line => {
+    const product = products.find(p => p.slug === line.slug)!;
+    const price = choiceFor(product, line.variant).price;
+    return { ...line, name: product.name, price };
+  });
+  const subtotal = lines.reduce((sum, line) => sum + line.price * line.quantity, 0);
+
+  async function submit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (busy) return;
+    const form = new FormData(event.currentTarget);
+    setBusy(true);
+    setError("");
+    try {
+      const payload = JSON.stringify({
+        ...Object.fromEntries(form), whatsapp: form.has("whatsapp"), basket, subtotal,
+      });
+      const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(payload));
+      const key = "order-" + Array.from(new Uint8Array(digest)).join("-");
+      const id = sessionStorage.getItem(key) || crypto.randomUUID();
+      sessionStorage.setItem(key, id);
+      const response = await fetch("/api/orders", {
+        method: "POST", headers: { "Content-Type": "application/json", "Idempotency-Key": id },
+        body: payload, signal: AbortSignal.timeout(15000),
+      });
+      if (response.status === 400) {
+        setError("Check your contact details and bag. Refresh if prices have changed.");
+        return;
+      }
+      const data = await response.json();
+      if (!response.ok || !data.reference) throw new Error();
+      sessionStorage.removeItem(key);
+      setReference(data.reference);
+      basket.forEach(line => update(line.slug, line.variant, -line.quantity));
+    } catch {
+      setError("We couldn’t confirm your order. Your bag is saved here. Retry with the same details or call 0180109922.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (reference) return (
+    <div className="info-panel" role="status">
+      <h3>Order received · {reference}</h3>
+      <p>We’re processing your order. We’ll email your reference and contact you after checking stock and delivery costs. Pay when your order arrives.</p>
+      <button className="button full" onClick={() => setPanel(null)}>Keep exploring</button>
+    </div>
+  );
+
+  return (
+    <form className="order-form" onSubmit={submit}>
+      <button type="button" className="text-link" disabled={busy} onClick={() => setPanel("bag")}>← Edit bag</button>
+      {lines.map(line => (
+        <div className="order-row" key={JSON.stringify([line.slug,line.variant])}>
+          <span>{line.quantity} × {line.name}<small>{line.variant}</small></span>
+          <strong>{money(line.price * line.quantity)}</strong>
+        </div>
+      ))}
+      <div className="order-row"><b>Subtotal</b><b>{money(subtotal)}</b></div>
+      <p>Pay on delivery. We’ll confirm stock, delivery time and the full cost including delivery before dispatch.</p>
+      <fieldset disabled={busy}>
+        <label>Full name<input required name="name" autoComplete="name" maxLength={90} /></label>
+        <label>Phone number<input required name="phone" type="tel" autoComplete="tel" placeholder="0712 345 678" maxLength={22} pattern="(0|[+]?254)[ ]?[17]([ ]?[0-9]){8}" title="Enter a Kenyan mobile number such as 0712 345 678" /></label>
+        <label>Email for order confirmation<input required name="email" type="email" autoComplete="email" maxLength={160} /></label>
+        <label>Delivery area or landmark<input required name="area" placeholder="e.g. Kilimani, Yaya Centre" maxLength={150} /></label>
+        <label className="order-consent"><input type="checkbox" name="whatsapp" />Contact me on WhatsApp about this order. Otherwise, please call me.</label>
+      </fieldset>
+      {error && <p role="alert">{error}</p>}
+      <button className="button full" disabled={busy}>{busy ? "Placing order…" : "Place order"}</button>
+    </form>
   );
 }

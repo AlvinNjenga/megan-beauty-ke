@@ -43,3 +43,6 @@ next-env.d.ts
 /dist/
 /.prerender/
 /verification/
+
+.dev.vars*
+.wrangler/
