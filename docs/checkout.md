@@ -44,6 +44,18 @@ Place a test order. Verify immediate on-screen and email acknowledgement, the in
 
 The checkout UI and Worker are in the repository. Live orders are disabled until configured. GitHub Pages alone cannot handle POST /api/orders. Keep the store and API on one origin with Workers Static Assets.
 
+### Deployment status — 2026-12-30
+
+- Cloudflare: `megyn-checkout` is deployed on `megyn-checkout.mumbiandco.workers.dev`. Version `8560a7f5` was deployed using Wrangler on December 26, 2026. Static assets and the `DB` binding exist, and a scheduled trigger is configured.
+- D1: `megyn-orders` exists with the database ID in `wrangler.toml`. A read-only schema query confirmed `orders`, `jobs` and `pending_jobs` match `worker/schema.sql`.
+- Production runtime settings: `ORDERS_ENABLED=false` is deployed. `RESEND_API_KEY`, `ORDER_FROM` and `SHOP_EMAIL` are configured as encrypted secrets. WhatsApp credentials still need configuring. Worker logs and traces are disabled. No custom domain or route is attached to the Worker.
+- Resend: `megynbeauty.co.ke` is verified in the mumbiandco account. Created the `Megyn checkout` API key with sending access restricted to that domain. Sender is `Megyn Beauty <orders@megynbeauty.co.ke>` and the interim shop inbox is `mumbiandco@gmail.com`.
+- Live email test: order `MG-FCA886D3` was placed on the workers.dev storefront using a clearly marked test customer and delivery area, one Pastel Makeup Sponge Set (KSh 350), and the shop inbox as the test customer email. Resend reported both confirmation and shop notification emails as Delivered. This order is a test only; do not fulfil or contact the dummy phone number. Orders were disabled again afterward and the encrypted secrets remain configured.
+- Local verification: `node scripts/check-orders.mjs` passed on Node 24.24.0 (mocked notifications).
+- Next: verify the WhatsApp sender and template. Complete the remaining integration and launch checks before enabling orders and cutting over the domain.
+
+### Remaining checklist
+
 1. Confirm the production prices, shop inbox and domain. Build with `npm run build`. Run `node scripts/check-orders.mjs` for an offline SQLite test with mocked notification services.
 2. Sign in with `npx wrangler login`. Create `megyn-orders` using `npx wrangler d1 create megyn-orders`, copy its database ID into wrangler.toml, then run `npx wrangler d1 execute megyn-orders --remote --file worker/schema.sql`. Use separate test and production databases.
 3. Verify the sending domain in Resend. Configure ORDER_FROM and SHOP_EMAIL using Wrangler secrets. Use a sending-only RESEND_API_KEY restricted to the domain. Set secrets with `npx wrangler secret put NAME` and never commit their values.
