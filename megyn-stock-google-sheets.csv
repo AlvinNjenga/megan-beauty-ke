@@ -1,0 +1,143 @@
+SKU,Product Name,Brand,Category,Type,Variant,Size,Cost Price (KES),Selling Price (KES)
+MGY-000-01,The Scrub Rich Bubble Body Scrub,Yan Namei Ji,Body Care,Body scrubs,Milk & Peach,350g,,800.00
+MGY-019-01,Coffee Sea Salt Bath Spa Scrub,,Body Care,Body scrubs,"","",,800.00
+MGY-062-01,Kojic Acid Sugar Scrub,,Body Care,Body scrubs,"",350g,,800.00
+MGY-009-01,Super Whitening Body Lotion,Veet Gold,Body Care,Body lotions,Papaya,300ml,,950.00
+MGY-009-02,Super Whitening Body Lotion,Veet Gold,Body Care,Body lotions,Cocoa Butter,300ml,,950.00
+MGY-009-03,Super Whitening Body Lotion,Veet Gold,Body Care,Body lotions,Almond,300ml,,950.00
+MGY-057-01,Turmeric Super Whitening Oil,Veet Gold,Body Care,Body oils,"",100ml,,500.00
+MGY-057-02,Turmeric Super Whitening Oil,Veet Gold,Body Care,Body oils,"",200ml,,800.00
+MGY-057-03,Turmeric Super Whitening Oil,Veet Gold,Body Care,Body oils,"",300ml,,1050.00
+MGY-051-01,Rice Milk Soap,K Brothers,Body Care,Bar soaps,"","",,350.00
+MGY-018-01,Skin Lightening Soap,Kojie San,Body Care,Bar soaps,"","",,350.00
+MGY-023-01,Turmeric Super Whitening Soap,Veet Gold,Body Care,Bar soaps,"",250g,,350.00
+MGY-028-01,Herbal Soap with Honey,Asantee,Body Care,Bar soaps,Papaya,"",,350.00
+MGY-028-02,Herbal Soap with Honey,Asantee,Body Care,Bar soaps,Tamarind & Turmeric,"",,350.00
+MGY-049-01,Black Soap,Dr Rashel,Body Care,Bar soaps,"","",,350.00
+MGY-007-01,Pink Roll-On Deodorant,Eskoda,Body Care,Roll-on deodorants,"","",,350.00
+MGY-050-01,Roll-On Deodorant,Darker Norie,Body Care,Roll-on deodorants,"","",,350.00
+MGY-034-01,Vitamin E Serum,Kiss Beauty,Skincare,Face serums,"",30ml,,650.00
+MGY-004-01,Collagen Anti-Aging Serum,Fruit of the Wokali,Skincare,Face serums,"","",,650.00
+MGY-006-01,Snail Facial Serum,Fruit of the Wokali,Skincare,Face serums,"","",,650.00
+MGY-021-01,99% Vitamin C Facial Serum,Fruit of the Wokali,Skincare,Face serums,"","",,650.00
+MGY-039-01,Turmeric Anti-Oxidation Face Serum,Sadoer,Skincare,Face serums,"",30ml,,650.00
+MGY-003-01,Turmeric Antioxygen Acne Cleanser,Sadoer,Skincare,Facial cleansers,"",100g,,550.00
+MGY-016-01,Turmeric & Kojic Acid Cleansing Mousse,Sadoer,Skincare,Facial cleansers,"",120ml,,550.00
+MGY-047-01,Aloe Vera Hydro Moist Face Mousse,Sadoer,Skincare,Facial cleansers,"","",,550.00
+MGY-022-01,Kojic Acid Turmeric Cleansing Pads,Sadoer,Skincare,Cleansing pads,"",50 pads,,700.00
+MGY-024-01,99% Aloe Vera Soothing Gel,,Skincare,Moisturisers,"",120ml,,350.00
+MGY-024-02,99% Aloe Vera Soothing Gel,,Skincare,Moisturisers,"",160ml,,450.00
+MGY-024-03,99% Aloe Vera Soothing Gel,,Skincare,Moisturisers,"",260ml,,650.00
+MGY-017-01,Turmeric Antioxidant Repair Face Cream,Sadoer,Skincare,Moisturisers,"",50g,,650.00
+MGY-013-01,Collagen Anti-Aging Facial Mask,Sadoer,Skincare,Face masks,"",1 mask,,150.00
+MGY-008-01,Collagen Firming Skincare Set,Sadoer,Skincare,Skincare sets,"",6 pieces,,2850.00
+MGY-031-01,Collagen Anti-Aging Sunscreen Lotion,Sadoer,Skincare,Sun care,"",400ml,,1100.00
+MGY-002-01,Probiotic + Prebiotic Gummies,OLIS,Wellness,Gummies,"",60 pieces,,1750.00
+MGY-010-01,Turmeric Curcumin & Ginger Gummies,Veet Gold,Wellness,Gummies,"",60 pieces,,1750.00
+MGY-012-01,Apple Cider Vinegar Gummies,Envy,Wellness,Gummies,"",60 pieces,,1750.00
+MGY-032-01,Omega-3 Fish Oil,Beauty Care,Wellness,Supplements,"",60 pieces,,1850.00
+MGY-044-01,Women's Probiotic + Slippery Elm,Jiabei Health,Wellness,Supplements,"","",,1850.00
+MGY-035-01,9PM Eau de Parfum,Diviloo,Fragrance,Eau de parfum,Original,100ml,,2500.00
+MGY-035-02,9PM Eau de Parfum,Diviloo,Fragrance,Eau de parfum,Elixir,100ml,,2500.00
+MGY-035-03,9PM Eau de Parfum,Diviloo,Fragrance,Eau de parfum,Rebel,100ml,,2500.00
+MGY-030-01,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,9PM Elixir,35ml,,700.00
+MGY-030-02,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,Fakhar Lattafa,35ml,,700.00
+MGY-030-03,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,Mayar,35ml,,700.00
+MGY-030-04,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,Hayaati,35ml,,700.00
+MGY-030-05,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,Club de Nuit Woman,35ml,,700.00
+MGY-030-06,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,Now Rouge,35ml,,700.00
+MGY-030-07,Mini Eau de Parfum Travel Spray,,Fragrance,Eau de parfum,Hayaati Florence,35ml,,700.00
+MGY-076-01,Mini Eau de Parfum Travel Spray,Afnan,Fragrance,Eau de parfum,Yara,20ml,,500.00
+MGY-076-02,Mini Eau de Parfum Travel Spray,Afnan,Fragrance,Eau de parfum,Ameerat Al Arab,20ml,,500.00
+MGY-076-03,Mini Eau de Parfum Travel Spray,Afnan,Fragrance,Eau de parfum,Haya,20ml,,500.00
+MGY-076-04,Mini Eau de Parfum Travel Spray,Afnan,Fragrance,Eau de parfum,Her Confession,20ml,,500.00
+MGY-076-05,Mini Eau de Parfum Travel Spray,Afnan,Fragrance,Eau de parfum,Asad,20ml,,500.00
+MGY-072-01,Signature Collection Mini Body Splash,Dear Body,Fragrance,Body mists,Berry Vanilla,59ml,,450.00
+MGY-072-02,Signature Collection Mini Body Splash,Dear Body,Fragrance,Body mists,Warm Night,59ml,,450.00
+MGY-072-03,Signature Collection Mini Body Splash,Dear Body,Fragrance,Body mists,Enjoy Life,59ml,,450.00
+MGY-072-04,Signature Collection Mini Body Splash,Dear Body,Fragrance,Body mists,Japanese Cherry Blossom,59ml,,450.00
+MGY-055-01,Body Mist,Dear Body,Fragrance,Body mists,Tuesday,250ml,,900.00
+MGY-055-02,Body Mist,Dear Body,Fragrance,Body mists,Saturday,250ml,,900.00
+MGY-048-01,Fragrance Mist,Body Philosophy,Fragrance,Body mists,Sexy Night,250ml,,900.00
+MGY-048-02,Fragrance Mist,Body Philosophy,Fragrance,Body mists,Cocktail & Confetti,250ml,,900.00
+MGY-065-01,Pink Fragrance Mist,Burphrise,Fragrance,Body mists,"",250ml,,900.00
+MGY-033-01,Fix Me! Matte + Poreless Liquid Foundation,Classic Dream,Makeup,Foundation,235,37ml,,850.00
+MGY-081-01,Lightful Perfect Finish UV 2-in-1 Foundation,Black Opal,Makeup,Foundation,Tray position 1,"",,850.00
+MGY-081-02,Lightful Perfect Finish UV 2-in-1 Foundation,Black Opal,Makeup,Foundation,Tray position 2,"",,850.00
+MGY-081-03,Lightful Perfect Finish UV 2-in-1 Foundation,Black Opal,Makeup,Foundation,Tray position 3,"",,850.00
+MGY-081-04,Lightful Perfect Finish UV 2-in-1 Foundation,Black Opal,Makeup,Foundation,Tray position 4,"",,850.00
+MGY-081-05,Lightful Perfect Finish UV 2-in-1 Foundation,Black Opal,Makeup,Foundation,Tray position 5,"",,850.00
+MGY-081-06,Lightful Perfect Finish UV 2-in-1 Foundation,Black Opal,Makeup,Foundation,Tray position 6,"",,850.00
+MGY-036-01,Chocolate Bar Lip Gloss,Kiss Beauty,Makeup,Lip gloss,"","",,450.00
+MGY-082-01,Glitter Shiny Lip Gloss,3Q Beauty,Makeup,Lip gloss,Tray position 1,"",,450.00
+MGY-082-02,Glitter Shiny Lip Gloss,3Q Beauty,Makeup,Lip gloss,Tray position 2,"",,450.00
+MGY-082-03,Glitter Shiny Lip Gloss,3Q Beauty,Makeup,Lip gloss,Tray position 3,"",,450.00
+MGY-082-04,Glitter Shiny Lip Gloss,3Q Beauty,Makeup,Lip gloss,Tray position 4,"",,450.00
+MGY-082-05,Glitter Shiny Lip Gloss,3Q Beauty,Makeup,Lip gloss,Tray position 5,"",,450.00
+MGY-082-06,Glitter Shiny Lip Gloss,3Q Beauty,Makeup,Lip gloss,Tray position 6,"",,450.00
+MGY-059-01,Matte Lip Gloss,Romantic Bird,Makeup,Lip gloss,Tray position 1,"",,450.00
+MGY-059-02,Matte Lip Gloss,Romantic Bird,Makeup,Lip gloss,Tray position 2,"",,450.00
+MGY-059-03,Matte Lip Gloss,Romantic Bird,Makeup,Lip gloss,Tray position 3,"",,450.00
+MGY-059-04,Matte Lip Gloss,Romantic Bird,Makeup,Lip gloss,Tray position 4,"",,450.00
+MGY-059-05,Matte Lip Gloss,Romantic Bird,Makeup,Lip gloss,Tray position 5,"",,450.00
+MGY-059-06,Matte Lip Gloss,Romantic Bird,Makeup,Lip gloss,Tray position 6,"",,450.00
+MGY-052-01,Chocolate Watery Lip Glaze,Karite,Makeup,Lip gloss,Chocolate,"",,550.00
+MGY-073-01,Superstar Velvet Matte Lip Gloss,Kiss Beauty,Makeup,Lip gloss,Tray position 1,"",,450.00
+MGY-073-02,Superstar Velvet Matte Lip Gloss,Kiss Beauty,Makeup,Lip gloss,Tray position 2,"",,450.00
+MGY-073-03,Superstar Velvet Matte Lip Gloss,Kiss Beauty,Makeup,Lip gloss,Tray position 3,"",,450.00
+MGY-073-04,Superstar Velvet Matte Lip Gloss,Kiss Beauty,Makeup,Lip gloss,Tray position 4,"",,450.00
+MGY-073-05,Superstar Velvet Matte Lip Gloss,Kiss Beauty,Makeup,Lip gloss,Tray position 5,"",,450.00
+MGY-073-06,Superstar Velvet Matte Lip Gloss,Kiss Beauty,Makeup,Lip gloss,Tray position 6,"",,450.00
+MGY-071-01,Shiny Glow Moisturizing Lip Gloss,Karite,Makeup,Lip gloss,01,15ml,,550.00
+MGY-071-02,Shiny Glow Moisturizing Lip Gloss,Karite,Makeup,Lip gloss,02,15ml,,550.00
+MGY-071-03,Shiny Glow Moisturizing Lip Gloss,Karite,Makeup,Lip gloss,03,15ml,,550.00
+MGY-071-04,Shiny Glow Moisturizing Lip Gloss,Karite,Makeup,Lip gloss,04,15ml,,550.00
+MGY-071-05,Shiny Glow Moisturizing Lip Gloss,Karite,Makeup,Lip gloss,05,15ml,,550.00
+MGY-071-06,Shiny Glow Moisturizing Lip Gloss,Karite,Makeup,Lip gloss,06,15ml,,550.00
+MGY-061-01,Twinkle Glossy Lip Oil,Romantic Tale,Makeup,Lip oils,"","",,350.00
+MGY-067-01,Hydration Lip Butter Balm,Febble,Makeup,Lip balms,Dark Chocolate,10.8g,,400.00
+MGY-067-02,Hydration Lip Butter Balm,Febble,Makeup,Lip balms,Cappuccino,10.8g,,400.00
+MGY-067-03,Hydration Lip Butter Balm,Febble,Makeup,Lip balms,Vanilla Swirl,10.8g,,400.00
+MGY-067-04,Hydration Lip Butter Balm,Febble,Makeup,Lip balms,Caramel,10.8g,,400.00
+MGY-067-05,Hydration Lip Butter Balm,Febble,Makeup,Lip balms,Popcorn,10.8g,,400.00
+MGY-067-06,Hydration Lip Butter Balm,Febble,Makeup,Lip balms,Toasted Milk,10.8g,,400.00
+MGY-066-01,Unlimited Stylo Lipstick,KIKO Milano,Makeup,Lipstick,01,1.4g,,650.00
+MGY-066-02,Unlimited Stylo Lipstick,KIKO Milano,Makeup,Lipstick,02,1.4g,,650.00
+MGY-066-03,Unlimited Stylo Lipstick,KIKO Milano,Makeup,Lipstick,03,1.4g,,650.00
+MGY-066-04,Unlimited Stylo Lipstick,KIKO Milano,Makeup,Lipstick,06,1.4g,,650.00
+MGY-066-05,Unlimited Stylo Lipstick,KIKO Milano,Makeup,Lipstick,12,1.4g,,650.00
+MGY-056-01,Lasting Eyeliner,Kiss Beauty,Makeup,Eyeliner,"","",,350.00
+MGY-078-01,Smooth Tattoo Eyeliner,Karite,Makeup,Eyeliner,"","",,350.00
+MGY-054-01,18-Colour Eyeshadow Palette,Dodo Girl,Makeup,Eyeshadow,"","",,950.00
+MGY-077-01,Charming All-in-One Makeup Palette,,Makeup,Makeup palettes,"","",,1800.00
+MGY-060-01,Pastel Makeup Sponge Set,,Beauty Tools,Makeup sponges,"",3-Pack,,350.00
+MGY-069-01,Powder Puff Makeup Sponge Set,,Beauty Tools,Makeup sponges,"",3-Pack,,350.00
+MGY-074-01,Super Bond Hair Bonding Glue,Lanell,Hair Care,Hair adhesives,"",30ml,,300.00
+MGY-118-01,Sì Passione Intense,Giorgio Armani,Fragrance,Eau de parfum,"",100ml,,3200.00
+MGY-119-01,Onyx,MCM,Fragrance,Eau de parfum,"",75ml,,2600.00
+MGY-120-01,Million Gold Intense,Rabanne,Fragrance,Eau de parfum,"","",,3200.00
+MGY-121-01,My Way,Giorgio Armani,Fragrance,Eau de parfum,"","",,2950.00
+MGY-122-01,Good Girl Blush Elixir,Carolina Herrera,Fragrance,Eau de parfum,"",80ml,,3200.00
+MGY-123-01,Miss Dior Blooming Bouquet,Dior,Fragrance,Perfume,"","",,2950.00
+MGY-124-01,Uomo Born in Roma Intense,Valentino,Fragrance,Eau de parfum,"",100ml,,3200.00
+MGY-125-01,Armani Code Parfum,Giorgio Armani,Fragrance,Parfum,"","",,3150.00
+MGY-126-01,Collector's Edition,MCM,Fragrance,Eau de parfum,"",75ml,,2700.00
+MGY-127-01,Million Gold for Her,Rabanne,Fragrance,Eau de parfum,"","",,3200.00
+MGY-129-01,Sauvage,Dior,Fragrance,Eau de parfum,"","",,3200.00
+MGY-130-01,Coco Mademoiselle,Chanel,Fragrance,Eau de parfum,"",100ml,,3400.00
+MGY-131-01,Aventus,Creed,Fragrance,Perfume,"",100ml,,3900.00
+MGY-132-01,La Nuit Trésor Le Parfum,Lancôme,Fragrance,Parfum,"",100ml,,3100.00
+MGY-133-01,Boss Bottled,Hugo Boss,Fragrance,Perfume,"",100ml,,2700.00
+MGY-134-01,Hugo Man,Hugo Boss,Fragrance,Perfume,"",150ml,,3000.00
+MGY-135-01,Flora Gorgeous Gardenia Intense,Gucci,Fragrance,Perfume,"",100ml,,3300.00
+MGY-136-01,La Nuit de L'Homme,Yves Saint Laurent,Fragrance,Eau de parfum,"",100ml,,3100.00
+MGY-137-01,J'adore,Dior,Fragrance,Eau de parfum,"","",,3200.00
+MGY-138-01,Paradoxe,Prada,Fragrance,Eau de parfum,"",90ml,,3150.00
+MGY-139-01,Devotion,Dolce & Gabbana,Fragrance,Eau de parfum,"","",,3000.00
+MGY-140-01,Chance,Chanel,Fragrance,Eau de toilette,"",100ml,,3000.00
+MGY-141-01,Love Story,Chloé,Fragrance,Eau de toilette,"",75ml,,2800.00
+MGY-142-01,Donna Born in Roma Intense,Valentino,Fragrance,Eau de parfum,"",100ml,,3200.00
+MGY-143-01,Fahrenheit,Dior,Fragrance,Perfume,"","",,2900.00
+MGY-144-01,Black Opium,Yves Saint Laurent,Fragrance,Eau de parfum,"",90ml,,3200.00
+MGY-145-01,Vanilla 28,Kayali,Fragrance,Eau de parfum,"",100ml,,3300.00
+MGY-146-01,Hypnotic Poison,Dior,Fragrance,Eau de parfum,"","",,3050.00
